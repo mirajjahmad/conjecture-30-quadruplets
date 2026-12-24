@@ -1,0 +1,1876 @@
+{
+ "unbiased": {
+  "shifts": {
+   "plus1": 39,
+   "minus1": 4,
+   "near_strict": 31,
+   "near_either": 36,
+   "on_TCT_TCC": 30,
+   "elsewhere_strict": 8,
+   "elsewhere_either": 3,
+   "background_strict": 0.06019598693420439,
+   "background_either": 0.03826411572561829,
+   "p_strict": 5.583777920073779e-31,
+   "p_either": 7.797732725435317e-48,
+   "aligned_codons": 2186,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ]
+  },
+  "quads": {
+   "as_quadruplet": 30,
+   "as_triplet": 3,
+   "types": {
+    "UCUA": 18,
+    "UCUU": 7,
+    "UCUG": 4,
+    "UCCA": 1
+   },
+   "ref_residue_at_quads": {
+    "P": 28,
+    "N": 1,
+    "I": 1
+   },
+   "ref_residue_at_UCA_UCG": {
+    "S": 31,
+    "A": 9,
+    "T": 5,
+    "I": 4,
+    "N": 3,
+    "E": 2,
+    "C": 2,
+    "D": 2,
+    "P": 2,
+    "L": 1,
+    "K": 1,
+    "V": 1,
+    "R": 1,
+    "F": 1,
+    "G": 1,
+    "Y": 1
+   },
+   "ref_residue_at_CUN": {
+    "P": 6,
+    "L": 3,
+    "I": 2,
+    "A": 1,
+    "V": 1
+   },
+   "CCN_triplets": 10,
+   "quad_share_of_prolines": 0.75
+  },
+  "loci": [
+   {
+    "gene": "cob",
+    "coords": [
+     2989,
+     4138
+    ],
+    "score": 1076,
+    "identity": 0.557,
+    "plus1": 13,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad4",
+    "coords": [
+     6835,
+     8092
+    ],
+    "score": 643,
+    "identity": 0.393,
+    "plus1": 7,
+    "minus1": 3,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad1",
+    "coords": [
+     4957,
+     5882
+    ],
+    "score": 635,
+    "identity": 0.484,
+    "plus1": 8,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad2",
+    "coords": [
+     386,
+     1689
+    ],
+    "score": 450,
+    "identity": 0.326,
+    "plus1": 5,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "rps12",
+    "coords": [
+     2130,
+     2473
+    ],
+    "score": 303,
+    "identity": 0.565,
+    "plus1": 0,
+    "minus1": 1,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad11",
+    "coords": [
+     6127,
+     6717
+    ],
+    "score": 291,
+    "identity": 0.345,
+    "plus1": 3,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad3",
+    "coords": [
+     1773,
+     2118
+    ],
+    "score": 238,
+    "identity": 0.391,
+    "plus1": 1,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad9",
+    "coords": [
+     4167,
+     4585
+    ],
+    "score": 229,
+    "identity": 0.393,
+    "plus1": 2,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   },
+   {
+    "gene": "nad4L",
+    "coords": [
+     4645,
+     4899
+    ],
+    "score": 213,
+    "identity": 0.494,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   }
+  ]
+ },
+ "quad": {
+  "shifts": {
+   "plus1": 2,
+   "minus1": 0,
+   "near_strict": 0,
+   "near_either": 0,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 2,
+   "elsewhere_either": 2,
+   "background_strict": 0.09703872437357632,
+   "background_either": 0.06104783599088838,
+   "p_strict": 1.0,
+   "p_either": 1.0,
+   "aligned_codons": 2197,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "nad11",
+    "rps12",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ]
+  },
+  "quads": {
+   "as_quadruplet": 44,
+   "as_triplet": 0,
+   "types": {
+    "UCUA": 26,
+    "UCUU": 9,
+    "UCUG": 7,
+    "UCCA": 2
+   },
+   "ref_residue_at_quads": {
+    "P": 40,
+    "-": 1,
+    "N": 1,
+    "I": 1,
+    "K": 1
+   },
+   "ref_residue_at_UCA_UCG": {
+    "S": 31,
+    "A": 9,
+    "T": 5,
+    "I": 4,
+    "N": 3,
+    "E": 2,
+    "C": 2,
+    "D": 2,
+    "P": 2,
+    "L": 1,
+    "K": 1,
+    "V": 1,
+    "R": 1,
+    "F": 1,
+    "G": 1,
+    "Y": 1
+   },
+   "ref_residue_at_CUN": {
+    "L": 3,
+    "A": 1,
+    "I": 1
+   },
+   "CCN_triplets": 9,
+   "quad_share_of_prolines": 0.8301886792452831
+  },
+  "loci": [
+   {
+    "gene": "cob",
+    "coords": [
+     2989,
+     4138
+    ],
+    "score": 1316,
+    "identity": 0.588,
+    "plus1": 1,
+    "minus1": 0,
+    "quads": 12,
+    "stops": 0
+   },
+   {
+    "gene": "nad4",
+    "coords": [
+     6801,
+     8092
+    ],
+    "score": 797,
+    "identity": 0.4,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 11,
+    "stops": 0
+   },
+   {
+    "gene": "nad1",
+    "coords": [
+     4957,
+     5882
+    ],
+    "score": 789,
+    "identity": 0.51,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 8,
+    "stops": 0
+   },
+   {
+    "gene": "nad2",
+    "coords": [
+     386,
+     1689
+    ],
+    "score": 530,
+    "identity": 0.335,
+    "plus1": 1,
+    "minus1": 0,
+    "quads": 4,
+    "stops": 0
+   },
+   {
+    "gene": "nad11",
+    "coords": [
+     6117,
+     6717
+    ],
+    "score": 368,
+    "identity": 0.371,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 4,
+    "stops": 0
+   },
+   {
+    "gene": "rps12",
+    "coords": [
+     2130,
+     2473
+    ],
+    "score": 339,
+    "identity": 0.605,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 2,
+    "stops": 0
+   },
+   {
+    "gene": "nad3",
+    "coords": [
+     1773,
+     2118
+    ],
+    "score": 258,
+    "identity": 0.4,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 1,
+    "stops": 0
+   },
+   {
+    "gene": "nad9",
+    "coords": [
+     4167,
+     4585
+    ],
+    "score": 257,
+    "identity": 0.4,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 2,
+    "stops": 0
+   },
+   {
+    "gene": "nad4L",
+    "coords": [
+     4645,
+     4899
+    ],
+    "score": 213,
+    "identity": 0.494,
+    "plus1": 0,
+    "minus1": 0,
+    "quads": 0,
+    "stops": 0
+   }
+  ]
+ },
+ "shift_to_quad_nt": {
+  "plus1_within_9": 37,
+  "plus1": 39,
+  "minus1_within_9": 4,
+  "minus1": 4
+ },
+ "codon_ranking_unbiased": [
+  [
+   "TCC",
+   1,
+   1
+  ],
+  [
+   "TCT",
+   29,
+   32
+  ],
+  [
+   "GCA",
+   1,
+   12
+  ],
+  [
+   "CAG",
+   1,
+   12
+  ],
+  [
+   "TTG",
+   2,
+   58
+  ],
+  [
+   "AGG",
+   1,
+   50
+  ],
+  [
+   "GAG",
+   1,
+   50
+  ],
+  [
+   "GTA",
+   1,
+   120
+  ],
+  [
+   "ATA",
+   1,
+   210
+  ],
+  [
+   "TTA",
+   1,
+   241
+  ]
+ ],
+ "counterfactual": {
+  "sites": 44,
+  "min": 1,
+  "median": 20,
+  "loss_gt0": 44,
+  "loss_ge10": 40
+ },
+ "orfs": [
+  {
+   "gene": "cob",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.133,
+   "triplet_orf_cover": 0.308,
+   "triplet_orf_coords": [
+    3685,
+    4041
+   ],
+   "quad_open_to_end": false,
+   "quad_first_stop_frac": 0.994,
+   "quad_orf_cover": 0.994,
+   "quad_orf_coords": [
+    2993,
+    4156
+   ]
+  },
+  {
+   "gene": "nad4",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.123,
+   "triplet_orf_cover": 0.272,
+   "triplet_orf_coords": [
+    7078,
+    7431
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    6726,
+    8185
+   ]
+  },
+  {
+   "gene": "nad1",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.243,
+   "triplet_orf_cover": 0.243,
+   "triplet_orf_coords": [
+    5655,
+    5903
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    4942,
+    5903
+   ]
+  },
+  {
+   "gene": "nad2",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.476,
+   "triplet_orf_cover": 0.476,
+   "triplet_orf_coords": [
+    1066,
+    1701
+   ],
+   "quad_open_to_end": false,
+   "quad_first_stop_frac": 0.992,
+   "quad_orf_cover": 0.992,
+   "quad_orf_coords": [
+    393,
+    1701
+   ]
+  },
+  {
+   "gene": "nad11",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.334,
+   "triplet_orf_cover": 0.414,
+   "triplet_orf_coords": [
+    6115,
+    6366
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    6105,
+    6720
+   ]
+  },
+  {
+   "gene": "rps12",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.314,
+   "triplet_orf_cover": 0.314,
+   "triplet_orf_coords": [
+    2363,
+    2473
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    2118,
+    2473
+   ]
+  },
+  {
+   "gene": "nad3",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 1.0,
+   "triplet_orf_cover": 1.0,
+   "triplet_orf_coords": [
+    1738,
+    2118
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    1707,
+    2118
+   ]
+  },
+  {
+   "gene": "nad9",
+   "triplet_open_to_end": false,
+   "triplet_first_stop_frac": 0.365,
+   "triplet_orf_cover": 0.365,
+   "triplet_orf_coords": [
+    4430,
+    4621
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    4110,
+    4621
+   ]
+  },
+  {
+   "gene": "nad4L",
+   "triplet_open_to_end": true,
+   "triplet_first_stop_frac": 1.0,
+   "triplet_orf_cover": 1.0,
+   "triplet_orf_coords": [
+    4609,
+    4908
+   ],
+   "quad_open_to_end": true,
+   "quad_first_stop_frac": 1.0,
+   "quad_orf_cover": 1.0,
+   "quad_orf_coords": [
+    4609,
+    4908
+   ]
+  }
+ ],
+ "leave_one_out": {
+  "sites": 44,
+  "premature_stop": 39
+ },
+ "leftover_shifts_quad_mode": [
+  {
+   "gene": "cob",
+   "coords": [
+    3004,
+    3007
+   ],
+   "bases": "AGGA",
+   "shift": 1,
+   "unshifted_reading": [
+    "AGG",
+    "AAT",
+    "AAA",
+    "GAT",
+    "TAA",
+    "TAA"
+   ],
+   "stop_avoided": true,
+   "nt_to_alignment_end": 19
+  },
+  {
+   "gene": "nad2",
+   "coords": [
+    410,
+    413
+   ],
+   "bases": "TTAG",
+   "shift": 1,
+   "unshifted_reading": [
+    "TTA",
+    "GGT",
+    "TAT",
+    "ATG",
+    "TAT",
+    "TTA",
+    "TAA",
+    "AAA",
+    "CTT"
+   ],
+   "stop_avoided": true,
+   "nt_to_alignment_end": 28
+  }
+ ],
+ "phase_check": [
+  {
+   "gene": "cob",
+   "net_unbiased": 13,
+   "quad_mode": 13,
+   "same_phase": true
+  },
+  {
+   "gene": "nad4",
+   "net_unbiased": 4,
+   "quad_mode": 10,
+   "same_phase": true
+  },
+  {
+   "gene": "nad1",
+   "net_unbiased": 8,
+   "quad_mode": 8,
+   "same_phase": true
+  },
+  {
+   "gene": "nad2",
+   "net_unbiased": 5,
+   "quad_mode": 5,
+   "same_phase": true
+  },
+  {
+   "gene": "rps12",
+   "net_unbiased": -1,
+   "quad_mode": 2,
+   "same_phase": true
+  },
+  {
+   "gene": "nad11",
+   "net_unbiased": 3,
+   "quad_mode": 3,
+   "same_phase": true
+  },
+  {
+   "gene": "nad3",
+   "net_unbiased": 1,
+   "quad_mode": 1,
+   "same_phase": true
+  },
+  {
+   "gene": "nad9",
+   "net_unbiased": 2,
+   "quad_mode": 2,
+   "same_phase": true
+  },
+  {
+   "gene": "nad4L",
+   "net_unbiased": 0,
+   "quad_mode": 0,
+   "same_phase": true
+  }
+ ],
+ "cun_at_proline_unbiased": {
+  "total": 6,
+  "inside_a_quadruplet": 6
+ },
+ "codon_usage_quad_mode": {
+  "AAA": 42,
+  "AAC": 5,
+  "AAG": 48,
+  "AAT": 72,
+  "ACA": 29,
+  "ACC": 2,
+  "ACG": 16,
+  "ACT": 11,
+  "AGA": 26,
+  "AGC": 9,
+  "AGG": 48,
+  "AGT": 91,
+  "ATA": 213,
+  "ATG": 124,
+  "ATT": 33,
+  "CAA": 14,
+  "CAC": 1,
+  "CAG": 13,
+  "CAT": 22,
+  "CCA": 8,
+  "CCG": 1,
+  "CGG": 5,
+  "CGT": 22,
+  "CTA": 3,
+  "CTT": 2,
+  "GAA": 52,
+  "GAC": 2,
+  "GAG": 49,
+  "GAT": 55,
+  "GCA": 12,
+  "GCC": 1,
+  "GCG": 35,
+  "GCT": 16,
+  "GGA": 23,
+  "GGC": 3,
+  "GGG": 30,
+  "GGT": 178,
+  "GTA": 121,
+  "GTG": 50,
+  "GTT": 44,
+  "TAC": 7,
+  "TAT": 109,
+  "TCA": 22,
+  "TCG": 45,
+  "TGC": 2,
+  "TGG": 33,
+  "TGT": 28,
+  "TTA": 241,
+  "TTC": 1,
+  "TTG": 56,
+  "TTT": 76
+ },
+ "quads_with_unbiased_shift_within_9nt": 41,
+ "fisher_vs_page_sp2": {
+  "strict": 0.02699365024669198,
+  "either": 0.7137984039152394
+ },
+ "rule_scan": [
+  {
+   "rule": "TCY",
+   "longest_open_nt": 1460,
+   "nt_in_open_runs_ge450": 6548
+  },
+  {
+   "rule": "none (triplet)",
+   "longest_open_nt": 654,
+   "nt_in_open_runs_ge450": 2673
+  },
+  {
+   "rule": "CAY",
+   "longest_open_nt": 654,
+   "nt_in_open_runs_ge450": 2205
+  },
+  {
+   "rule": "GCY",
+   "longest_open_nt": 766,
+   "nt_in_open_runs_ge450": 1895
+  },
+  {
+   "rule": "CTY",
+   "longest_open_nt": 679,
+   "nt_in_open_runs_ge450": 1645
+  },
+  {
+   "rule": "TGY",
+   "longest_open_nt": 695,
+   "nt_in_open_runs_ge450": 1634
+  },
+  {
+   "rule": "CCY",
+   "longest_open_nt": 654,
+   "nt_in_open_runs_ge450": 1620
+  },
+  {
+   "rule": "ATY",
+   "longest_open_nt": 626,
+   "nt_in_open_runs_ge450": 1556
+  },
+  {
+   "rule": "CGY",
+   "longest_open_nt": 540,
+   "nt_in_open_runs_ge450": 1056
+  },
+  {
+   "rule": "AGY",
+   "longest_open_nt": 603,
+   "nt_in_open_runs_ge450": 1053
+  },
+  {
+   "rule": "GGY",
+   "longest_open_nt": 603,
+   "nt_in_open_runs_ge450": 1053
+  },
+  {
+   "rule": "ACY",
+   "longest_open_nt": 455,
+   "nt_in_open_runs_ge450": 905
+  },
+  {
+   "rule": "GAY",
+   "longest_open_nt": 533,
+   "nt_in_open_runs_ge450": 533
+  },
+  {
+   "rule": "TAY",
+   "longest_open_nt": 453,
+   "nt_in_open_runs_ge450": 453
+  },
+  {
+   "rule": "GTY",
+   "longest_open_nt": 450,
+   "nt_in_open_runs_ge450": 450
+  },
+  {
+   "rule": "TTY",
+   "longest_open_nt": 431,
+   "nt_in_open_runs_ge450": 0
+  },
+  {
+   "rule": "AAY",
+   "longest_open_nt": 324,
+   "nt_in_open_runs_ge450": 0
+  }
+ ],
+ "sweep": [
+  {
+   "setting": "baseline",
+   "plus1": 39,
+   "minus1": 4,
+   "near_strict": 31,
+   "near_either": 36,
+   "on_TCT_TCC": 30,
+   "elsewhere_strict": 8,
+   "elsewhere_either": 3,
+   "background_strict": 0.06019598693420439,
+   "background_either": 0.03826411572561829,
+   "p_strict": 5.583777920073779e-31,
+   "p_either": 7.797732725435317e-48,
+   "aligned_codons": 2186,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 2,
+   "q_minus1": 0
+  },
+  {
+   "setting": "frameshift -4",
+   "plus1": 159,
+   "minus1": 194,
+   "near_strict": 56,
+   "near_either": 64,
+   "on_TCT_TCC": 29,
+   "elsewhere_strict": 103,
+   "elsewhere_either": 95,
+   "background_strict": 0.1269968051118211,
+   "background_either": 0.16054313099041534,
+   "p_strict": 3.0886094647905594e-13,
+   "p_either": 2.6934388859824227e-13,
+   "aligned_codons": 2857,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "nad2",
+    "nad9",
+    "nad2",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 51,
+   "q_as_triplet": 35,
+   "q_plus1": 98,
+   "q_minus1": 174
+  },
+  {
+   "setting": "frameshift -8",
+   "plus1": 43,
+   "minus1": 7,
+   "near_strict": 34,
+   "near_either": 39,
+   "on_TCT_TCC": 32,
+   "elsewhere_strict": 9,
+   "elsewhere_either": 4,
+   "background_strict": 0.06030855539971949,
+   "background_either": 0.03740065451145395,
+   "p_strict": 1.1173275188960081e-33,
+   "p_either": 2.3394319259320952e-51,
+   "aligned_codons": 2189,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 43,
+   "q_as_triplet": 0,
+   "q_plus1": 3,
+   "q_minus1": 3
+  },
+  {
+   "setting": "frameshift -16",
+   "plus1": 33,
+   "minus1": 4,
+   "near_strict": 26,
+   "near_either": 31,
+   "on_TCT_TCC": 25,
+   "elsewhere_strict": 7,
+   "elsewhere_either": 2,
+   "background_strict": 0.05760151085930123,
+   "background_either": 0.039660056657223795,
+   "p_strict": 1.6922974394474826e-26,
+   "p_either": 1.728057020649978e-41,
+   "aligned_codons": 2155,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 1,
+   "q_minus1": 0
+  },
+  {
+   "setting": "frameshift -20",
+   "plus1": 32,
+   "minus1": 4,
+   "near_strict": 26,
+   "near_either": 31,
+   "on_TCT_TCC": 25,
+   "elsewhere_strict": 6,
+   "elsewhere_either": 1,
+   "background_strict": 0.05779251539554713,
+   "background_either": 0.03979156797726196,
+   "p_strict": 4.137187851232231e-27,
+   "p_either": 1.2067024210721736e-42,
+   "aligned_codons": 2147,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 0,
+   "q_minus1": 0
+  },
+  {
+   "setting": "frameshift -30",
+   "plus1": 25,
+   "minus1": 5,
+   "near_strict": 20,
+   "near_either": 24,
+   "on_TCT_TCC": 20,
+   "elsewhere_strict": 5,
+   "elsewhere_either": 1,
+   "background_strict": 0.051798561151079135,
+   "background_either": 0.045563549160671464,
+   "p_strict": 7.977464752822091e-22,
+   "p_either": 1.5322747483034837e-31,
+   "aligned_codons": 2115,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad4L",
+    "nad9"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 0,
+   "q_minus1": 0
+  },
+  {
+   "setting": "page proline settings (stop -12, min 140)",
+   "plus1": 39,
+   "minus1": 4,
+   "near_strict": 31,
+   "near_either": 36,
+   "on_TCT_TCC": 30,
+   "elsewhere_strict": 8,
+   "elsewhere_either": 3,
+   "background_strict": 0.06019598693420439,
+   "background_either": 0.03826411572561829,
+   "p_strict": 5.583777920073779e-31,
+   "p_either": 7.797732725435317e-48,
+   "aligned_codons": 2186,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 2,
+   "q_minus1": 0
+  },
+  {
+   "setting": "table 1",
+   "plus1": 39,
+   "minus1": 4,
+   "near_strict": 31,
+   "near_either": 36,
+   "on_TCT_TCC": 30,
+   "elsewhere_strict": 8,
+   "elsewhere_either": 3,
+   "background_strict": 0.06019598693420439,
+   "background_either": 0.03826411572561829,
+   "p_strict": 5.583777920073779e-31,
+   "p_either": 7.797732725435317e-48,
+   "aligned_codons": 2186,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 2,
+   "q_minus1": 0
+  },
+  {
+   "setting": "table 23",
+   "plus1": 26,
+   "minus1": 24,
+   "near_strict": 9,
+   "near_either": 11,
+   "on_TCT_TCC": 8,
+   "elsewhere_strict": 17,
+   "elsewhere_either": 15,
+   "background_strict": 0.06763925729442971,
+   "background_either": 0.07029177718832891,
+   "p_strict": 3.2025973301068416e-05,
+   "p_either": 5.91019027531787e-07,
+   "aligned_codons": 804,
+   "genes": [
+    "cob",
+    "nad1",
+    "nad4",
+    "rps12"
+   ],
+   "q_as_quadruplet": 25,
+   "q_as_triplet": 3,
+   "q_plus1": 25,
+   "q_minus1": 25
+  },
+  {
+   "setting": "fs_residue neutral",
+   "plus1": 42,
+   "minus1": 1,
+   "near_strict": 33,
+   "near_either": 40,
+   "on_TCT_TCC": 32,
+   "elsewhere_strict": 9,
+   "elsewhere_either": 2,
+   "background_strict": 0.0639887902849136,
+   "background_either": 0.04110228865016347,
+   "p_strict": 1.0002272123581395e-31,
+   "p_either": 2.845089722030958e-53,
+   "aligned_codons": 2184,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 0,
+   "q_plus1": 2,
+   "q_minus1": 0
+  },
+  {
+   "setting": "fs_residue any",
+   "plus1": 40,
+   "minus1": 5,
+   "near_strict": 28,
+   "near_either": 37,
+   "on_TCT_TCC": 26,
+   "elsewhere_strict": 12,
+   "elsewhere_either": 3,
+   "background_strict": 0.0541802895843064,
+   "background_either": 0.03736571695469407,
+   "p_strict": 1.0346989892802647e-26,
+   "p_either": 1.342719265759053e-49,
+   "aligned_codons": 2186,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad2",
+    "rps12",
+    "nad11",
+    "nad3",
+    "nad9",
+    "nad4L"
+   ],
+   "q_as_quadruplet": 44,
+   "q_as_triplet": 1,
+   "q_plus1": 3,
+   "q_minus1": 2
+  }
+ ],
+ "controls": [
+  {
+   "accession": "NC_000946",
+   "species": "Cafeteria roenbergensis",
+   "plus1": 4,
+   "minus1": 5,
+   "near_strict": 0,
+   "near_either": 1,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 4,
+   "elsewhere_either": 3,
+   "background_strict": 0.1746792130025663,
+   "background_either": 0.21402908468776732,
+   "p_strict": 1.0000000000000002,
+   "p_either": 0.6183845919098787,
+   "aligned_codons": 5854,
+   "genes": [
+    "cox1",
+    "nad5",
+    "nad7",
+    "atp1",
+    "cob",
+    "nad4",
+    "nad1",
+    "cox3",
+    "cox2",
+    "nad11",
+    "nad2",
+    "atp6",
+    "rpl2",
+    "nad9",
+    "rps12",
+    "nad3",
+    "rpl16",
+    "atp9",
+    "nad6",
+    "nad4L",
+    "rpl14",
+    "rpl6"
+   ],
+   "mean_identity": 0.504,
+   "q_as_quadruplet": 8,
+   "q_as_triplet": 215,
+   "UCN_codons": {
+    "TCT": 210,
+    "TCC": 9,
+    "TCA": 57,
+    "TCG": 14
+   },
+   "NNT_NNC_codons": 3349,
+   "NNA_NNG_codons": 2496,
+   "fourfold_box_Y_vs_R": {
+    "TC": [
+     219,
+     71
+    ],
+    "CC": [
+     161,
+     53
+    ],
+    "AC": [
+     177,
+     83
+    ],
+    "GC": [
+     180,
+     161
+    ],
+    "GT": [
+     190,
+     214
+    ],
+    "GG": [
+     136,
+     284
+    ],
+    "CT": [
+     147,
+     30
+    ],
+    "CG": [
+     164,
+     17
+    ]
+   },
+   "rule_scan_ge450": {
+    "none (triplet)": 37286,
+    "TGY": 21717,
+    "CAY": 11597,
+    "CGY": 11107,
+    "GGY": 10596,
+    "CTY": 9771,
+    "GCY": 8714,
+    "CCY": 7726,
+    "AGY": 7307,
+    "GTY": 7042,
+    "GAY": 5014,
+    "TTY": 2745,
+    "ACY": 2614,
+    "TCY": 2182,
+    "TAY": 2151,
+    "AAY": 1922,
+    "ATY": 998
+   }
+  },
+  {
+   "accession": "NC_002571",
+   "species": "Ochromonas danica",
+   "plus1": 1,
+   "minus1": 2,
+   "near_strict": 0,
+   "near_either": 1,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 1,
+   "elsewhere_either": 0,
+   "background_strict": 0.17040283161975392,
+   "background_either": 0.19298837013315354,
+   "p_strict": 1.0,
+   "p_either": 0.19298837013315354,
+   "aligned_codons": 5936,
+   "genes": [
+    "cox1",
+    "nad5",
+    "nad7",
+    "cob",
+    "nad4",
+    "nad1",
+    "nad11",
+    "cox3",
+    "cox2",
+    "nad2",
+    "nad9",
+    "atp6",
+    "rps12",
+    "rpl2",
+    "nad3",
+    "nad6",
+    "nad4L",
+    "atp9",
+    "rpl16",
+    "rpl14"
+   ],
+   "mean_identity": 0.547,
+   "q_as_quadruplet": 3,
+   "q_as_triplet": 215,
+   "UCN_codons": {
+    "TCT": 211,
+    "TCC": 5,
+    "TCA": 111,
+    "TCG": 15
+   },
+   "NNT_NNC_codons": 3367,
+   "NNA_NNG_codons": 2566,
+   "fourfold_box_Y_vs_R": {
+    "TC": [
+     216,
+     126
+    ],
+    "CC": [
+     123,
+     81
+    ],
+    "AC": [
+     160,
+     116
+    ],
+    "GC": [
+     176,
+     117
+    ],
+    "GT": [
+     243,
+     123
+    ],
+    "GG": [
+     222,
+     151
+    ],
+    "CT": [
+     96,
+     52
+    ],
+    "CG": [
+     33,
+     31
+    ]
+   },
+   "rule_scan_ge450": {
+    "none (triplet)": 29741,
+    "CGY": 20153,
+    "TGY": 10212,
+    "CTY": 9802,
+    "CAY": 8291,
+    "GCY": 8115,
+    "AGY": 7817,
+    "CCY": 7716,
+    "GGY": 4004,
+    "ACY": 2905,
+    "TAY": 2777,
+    "GTY": 2739,
+    "GAY": 2515,
+    "TTY": 2427,
+    "AAY": 1843,
+    "TCY": 1075,
+    "ATY": 0
+   }
+  },
+  {
+   "accession": "AF288091",
+   "species": "Thraustochytrium aureum",
+   "plus1": 1,
+   "minus1": 3,
+   "near_strict": 1,
+   "near_either": 1,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 0,
+   "elsewhere_either": 0,
+   "background_strict": 0.1797752808988764,
+   "background_either": 0.23560933448573898,
+   "p_strict": 0.1797752808988764,
+   "p_either": 0.23560933448573898,
+   "aligned_codons": 5789,
+   "genes": [
+    "cox1",
+    "nad5",
+    "nad7",
+    "cob",
+    "nad4",
+    "nad1",
+    "cox2",
+    "cox3",
+    "nad2",
+    "nad11",
+    "atp6",
+    "rpl2",
+    "nad9",
+    "nad3",
+    "rps12",
+    "nad6",
+    "nad4L",
+    "atp9",
+    "ymf16",
+    "rpl16",
+    "rps3"
+   ],
+   "mean_identity": 0.535,
+   "q_as_quadruplet": 7,
+   "q_as_triplet": 229,
+   "UCN_codons": {
+    "TCT": 197,
+    "TCC": 28,
+    "TCA": 77,
+    "TCG": 19
+   },
+   "NNT_NNC_codons": 3853,
+   "NNA_NNG_codons": 1932,
+   "fourfold_box_Y_vs_R": {
+    "TC": [
+     225,
+     96
+    ],
+    "CC": [
+     166,
+     46
+    ],
+    "AC": [
+     141,
+     98
+    ],
+    "GC": [
+     198,
+     85
+    ],
+    "GT": [
+     293,
+     108
+    ],
+    "GG": [
+     254,
+     131
+    ],
+    "CT": [
+     305,
+     86
+    ],
+    "CG": [
+     70,
+     32
+    ]
+   },
+   "rule_scan_ge450": {
+    "none (triplet)": 31623,
+    "CGY": 18122,
+    "GAY": 11822,
+    "TGY": 11696,
+    "GCY": 11466,
+    "CAY": 10452,
+    "GGY": 10089,
+    "CCY": 6809,
+    "TAY": 6788,
+    "TTY": 6363,
+    "ACY": 5643,
+    "GTY": 4824,
+    "CTY": 4521,
+    "AAY": 3891,
+    "AGY": 3528,
+    "TCY": 3494,
+    "ATY": 1526
+   }
+  },
+  {
+   "accession": "MH259702",
+   "species": "Aurantiochytrium acetophilum",
+   "plus1": 2,
+   "minus1": 4,
+   "near_strict": 0,
+   "near_either": 0,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 2,
+   "elsewhere_either": 2,
+   "background_strict": 0.19951590594744123,
+   "background_either": 0.257088520055325,
+   "p_strict": 1.0,
+   "p_either": 1.0,
+   "aligned_codons": 5790,
+   "genes": [
+    "cox1",
+    "nad5",
+    "cob",
+    "nad7",
+    "nad4",
+    "nad1",
+    "cox3",
+    "cox2",
+    "nad2",
+    "nad11",
+    "atp6",
+    "nad9",
+    "rpl2",
+    "nad6",
+    "rps12",
+    "nad3",
+    "nad4L",
+    "atp9",
+    "ymf16",
+    "rpl16",
+    "rps13",
+    "rpl6"
+   ],
+   "mean_identity": 0.537,
+   "q_as_quadruplet": 7,
+   "q_as_triplet": 252,
+   "UCN_codons": {
+    "TCT": 230,
+    "TCC": 27,
+    "TCA": 94,
+    "TCG": 20
+   },
+   "NNT_NNC_codons": 3681,
+   "NNA_NNG_codons": 2103,
+   "fourfold_box_Y_vs_R": {
+    "TC": [
+     257,
+     114
+    ],
+    "CC": [
+     166,
+     41
+    ],
+    "AC": [
+     201,
+     42
+    ],
+    "GC": [
+     226,
+     132
+    ],
+    "GT": [
+     275,
+     212
+    ],
+    "GG": [
+     227,
+     162
+    ],
+    "CT": [
+     199,
+     159
+    ],
+    "CG": [
+     122,
+     38
+    ]
+   },
+   "rule_scan_ge450": {
+    "none (triplet)": 24709,
+    "CAY": 9639,
+    "CGY": 8948,
+    "TGY": 8011,
+    "CTY": 7353,
+    "GCY": 7345,
+    "GAY": 6601,
+    "AGY": 6418,
+    "GTY": 4656,
+    "TAY": 4501,
+    "CCY": 4175,
+    "ACY": 3510,
+    "TCY": 3172,
+    "GGY": 2980,
+    "ATY": 2226,
+    "AAY": 2207,
+    "TTY": 2163
+   }
+  },
+  {
+   "accession": "MT267870",
+   "species": "Labyrinthula sp. SR_Ha_C",
+   "plus1": 0,
+   "minus1": 1,
+   "near_strict": 0,
+   "near_either": 0,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 0,
+   "elsewhere_either": 0,
+   "background_strict": 0.0010339123242349049,
+   "background_either": 0.006823821339950372,
+   "p_strict": null,
+   "p_either": null,
+   "aligned_codons": 4837,
+   "genes": [
+    "cox1",
+    "nad5",
+    "nad7",
+    "cob",
+    "nad4",
+    "nad1",
+    "cox3",
+    "cox2",
+    "nad11",
+    "atp6",
+    "nad2",
+    "nad9",
+    "rps12",
+    "nad3",
+    "atp9",
+    "nad4L",
+    "nad6"
+   ],
+   "mean_identity": 0.532,
+   "q_as_quadruplet": 0,
+   "q_as_triplet": 1,
+   "UCN_codons": {
+    "TCT": 1,
+    "TCC": 0,
+    "TCA": 77,
+    "TCG": 48
+   },
+   "NNT_NNC_codons": 1053,
+   "NNA_NNG_codons": 3783,
+   "fourfold_box_Y_vs_R": {
+    "TC": [
+     1,
+     125
+    ],
+    "CC": [
+     4,
+     146
+    ],
+    "AC": [
+     1,
+     202
+    ],
+    "GC": [
+     4,
+     239
+    ],
+    "GT": [
+     5,
+     581
+    ],
+    "GG": [
+     105,
+     536
+    ],
+    "CT": [
+     0,
+     31
+    ],
+    "CG": [
+     0,
+     9
+    ]
+   },
+   "rule_scan_ge450": {
+    "none (triplet)": 39833,
+    "GTY": 38689,
+    "GCY": 37809,
+    "CGY": 36525,
+    "TCY": 34940,
+    "ACY": 33915,
+    "CTY": 32830,
+    "ATY": 32277,
+    "TGY": 31204,
+    "CCY": 31056,
+    "AGY": 28769,
+    "GGY": 28528,
+    "CAY": 25578,
+    "GAY": 25483,
+    "AAY": 24174,
+    "TTY": 24103,
+    "TAY": 16520
+   }
+  }
+ ],
+ "controls_total": {
+  "plus1": 8,
+  "minus1": 15,
+  "near_strict": 1,
+  "near_either": 3,
+  "aligned_codons": 28206,
+  "q_as_quadruplet": 25,
+  "q_as_triplet": 912
+ },
+ "second_panel": {
+  "n_proteins": 166,
+  "unbiased": {
+   "plus1": 41,
+   "minus1": 5,
+   "near_strict": 32,
+   "near_either": 38,
+   "on_TCT_TCC": 27,
+   "elsewhere_strict": 9,
+   "elsewhere_either": 3,
+   "background_strict": 0.058722674667809685,
+   "background_either": 0.039862837548221175,
+   "p_strict": 8.263691858867558e-32,
+   "p_either": 6.27677665095352e-50,
+   "aligned_codons": 2379,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad11",
+    "nad2",
+    "rps12",
+    "nad3",
+    "nad9",
+    "nad4L",
+    "nad6"
+   ]
+  },
+  "quad_shifts": {
+   "plus1": 2,
+   "minus1": 2,
+   "near_strict": 0,
+   "near_either": 0,
+   "on_TCT_TCC": 0,
+   "elsewhere_strict": 2,
+   "elsewhere_either": 2,
+   "background_strict": 0.09140461215932914,
+   "background_either": 0.05828092243186583,
+   "p_strict": 1.0,
+   "p_either": 1.0,
+   "aligned_codons": 2389,
+   "genes": [
+    "cob",
+    "nad4",
+    "nad1",
+    "nad11",
+    "nad2",
+    "rps12",
+    "nad3",
+    "nad9",
+    "nad4L",
+    "nad6"
+   ]
+  },
+  "quad": {
+   "as_quadruplet": 44,
+   "as_triplet": 1,
+   "types": {
+    "UCUA": 26,
+    "UCUU": 9,
+    "UCUG": 7,
+    "UCCA": 2
+   },
+   "ref_residue_at_quads": {
+    "P": 40,
+    "V": 2,
+    "L": 1,
+    "E": 1
+   },
+   "ref_residue_at_UCA_UCG": {
+    "S": 34,
+    "G": 6,
+    "V": 5,
+    "T": 4,
+    "A": 3,
+    "R": 3,
+    "P": 3,
+    "E": 2,
+    "K": 1,
+    "C": 1,
+    "D": 1,
+    "Q": 1,
+    "M": 1
+   },
+   "ref_residue_at_CUN": {
+    "L": 2,
+    "A": 1,
+    "V": 1
+   },
+   "CCN_triplets": 9,
+   "quad_share_of_prolines": 0.8301886792452831
+  },
+  "sites_shared": 44,
+  "sites_phytophthora_only": 0,
+  "sites_panel_only": 0
+ },
+ "conserved_sites": {
+  "unbiased": {
+   "UCU/UCC 4-base": {
+    "sites": 25,
+    "P": 25,
+    "residues": {
+     "P": 25
+    }
+   },
+   "UCU/UCC triplet": {
+    "sites": 1,
+    "P": 1,
+    "residues": {
+     "P": 1
+    }
+   },
+   "UCA/UCG": {
+    "sites": 25,
+    "P": 1,
+    "residues": {
+     "S": 22,
+     "K": 1,
+     "E": 1,
+     "P": 1
+    }
+   },
+   "CUN": {
+    "sites": 3,
+    "P": 2,
+    "residues": {
+     "P": 2,
+     "L": 1
+    }
+   },
+   "CCN": {
+    "sites": 8,
+    "P": 8,
+    "residues": {
+     "P": 8
+    }
+   }
+  },
+  "quad": {
+   "UCU/UCC 4-base": {
+    "sites": 35,
+    "P": 35,
+    "residues": {
+     "P": 35
+    }
+   },
+   "UCU/UCC triplet": {
+    "sites": 0,
+    "P": 0,
+    "residues": {}
+   },
+   "UCA/UCG": {
+    "sites": 26,
+    "P": 1,
+    "residues": {
+     "S": 23,
+     "K": 1,
+     "E": 1,
+     "P": 1
+    }
+   },
+   "CUN": {
+    "sites": 1,
+    "P": 0,
+    "residues": {
+     "L": 1
+    }
+   },
+   "CCN": {
+    "sites": 7,
+    "P": 7,
+    "residues": {
+     "P": 7
+    }
+   }
+  }
+ }
+}
