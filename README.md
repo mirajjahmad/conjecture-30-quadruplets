@@ -1,0 +1,88 @@
+# Conjecture 30 — four-base proline codons in two marine protists
+
+Independent in-silico re-test of Claude Conjecture **#30**:
+*"Mitochondria of two marine protists may encode most prolines with four-base codons."*
+
+Source: https://conjectures.claude.com/genome-gazing/30
+Machine-readable body: `data/conjecture30.page.json` (fetched from `/data/c/30/v1/page.json`)
+Verbatim text of all 15 blocks: `docs/conjecture30.verbatim.txt`
+
+## The claim
+
+In two unnamed marine protists (probable stramenopiles), mitochondrial genes stay in
+frame only if nearly every `UCU`/`UCC` codon is extended by a fourth base (A, G or U).
+These four-base units align with conserved prolines in reference proteins and would
+account for ~85% of mitochondrial prolines.
+
+Key numbers from the page, which we aim to reproduce or refute:
+
+| Claim | Reported value |
+|---|---|
+| UCU/UCC codons keeping frame only as quadruplets | 187 of 188 |
+| Forward (+1) vs backward (−1) frameshifts, species 1 | 95 vs 2 |
+| Forward frameshifts within 2 codons of UCU/UCC (sp1) | 83 near vs 12 elsewhere |
+| Same, species 2 | 76 near vs 5 elsewhere |
+| Conserved quadruplet sites aligning with proline | 74/77 (sp1), 62/65 (sp2) |
+| Control triplets UCA/UCG aligning with proline | 4 of 94 |
+| In-frame CUN aligning with proline | 0 of 20 (leucine at 12/20) |
+| Quadruplet counts sp1/sp2 | UCUA 56/49, UCUG 22/17, UCUU 18/16, UCCG 4/4, UCCA 1/3 |
+| RNA observations retaining the fourth base | 938 of 940 |
+| Proline tRNA position 37 = A; absent in stramenopile RefSeq | 0 of 238 |
+
+## The two open questions (both fully computational)
+
+1. **Do four-base codons preserve even dispensable prolines** by turning base
+   substitutions into frameshifts? Test: proline loss rate vs triplet-using relatives.
+2. **Did a serine tRNA stop reading UCU/UCC before they lengthened?** Test: find
+   relatives that avoid UCU and UCC while keeping UCA/UCG as serine.
+
+The page's own stated weakness, and our main target:
+> "Ribosomal slippage onto CUN, rather than four-base decoding, remains the default
+> explanation." … "How the quadruplets are read therefore remains open."
+
+## Verified environment (all tested on this machine, 2026-12-24)
+
+Windows 11, i9-14900KF (24c/32t), 32 GB RAM, 1.7 TB free. **No WSL, no Docker, no C compiler.**
+
+| Tool | Status |
+|---|---|
+| Python 3.12.16 via `uv` | venv at `.venv` |
+| `pyhmmer` 0.12.3 | works (HMM search verified) |
+| `biopython` 1.89, `biotite` 2.0.0, `numpy`, `polars`, `zstandard` | works |
+| `ViennaRNA` 2.8.0 | works (RNA folding verified) |
+| MMseqs2 (win64) | works **only via `mmseqs/mmseqs.bat`**, not `bin/mmseqs.exe` directly — the workflows need the bundled busybox/cygwin |
+| NCBI eutils, ENA portal, UniProt, AlphaFold, RCSB | all reachable |
+| `VIA-align`, ARAGORN, tRNAscan-SE, Infernal | **unavailable** (need Linux/gcc) |
+
+### Data access — established facts
+
+- **Logan** (pre-assembled SRA contigs) is public and works:
+  `https://logan-pub.s3.amazonaws.com/c/{ACC}/{ACC}.contigs.fa.zst`
+  FASTA headers are `>{ACC}_{index}`.
+- **Only `SRR12108688_276365` is confirmed to be a Logan contig.** The conjecture's
+  `ERR13828567_*` and `SRR35862876_*` IDs come from Anthropic's *own* assembly and do
+  **not** correspond to the same Logan contigs — verified: Logan's `ERR13828567_10197`
+  is a 40 kb contig with no mito homology. Species-1 contigs must be **reassembled**
+  from reads using the page's 25-mer recruitment method.
+- RefSeq mitochondrion division: `mitochondrion.1.genomic.gbff.gz` (403 MB) — contains
+  annotated tRNA features, so the position-37 survey needs **no** tRNA predictor.
+- `SRR12108688` raw fastq is 56 GB; Logan avoids downloading it.
+
+### Already confirmed here
+
+`data/SRR12108688_276365.fa` (8,952 bp, GC 31.6%) is genuinely mitochondrial:
+MMseqs2 vs *Phytophthora infestans* mito proteins gives E=3.2e-59 (218 bits).
+Critically, **the same reference protein hits in multiple frames at overlapping
+coordinates** (`NP_037603.1_9` in minus-frames 0, 1 and 2 across nt 1622–1976),
+which is the expected signature of frameshifts interrupting a gene — consistent with,
+but not yet proof of, quadruplet decoding.
+
+A naive 11-aa sliding-window frame detector was **too noisy to localise the shifts**
+and is not evidence either way. A proper frameshift-aware aligner is required.
+
+## Ground rules
+
+- Every claim in `results/` must be reproducible by a script in `src/`.
+- Report null and contradictory results. The page itself lists its limitations; ours must too.
+- Positive and negative controls are mandatory, not optional.
+- Never overwrite a result file; write a new timestamped one.

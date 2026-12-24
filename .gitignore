@@ -1,0 +1,9 @@
+.venv/
+*.zst
+*.gz
+*.sra
+data/logan/
+data/sra/
+data/refseq/
+tmp*/
+__pycache__/
