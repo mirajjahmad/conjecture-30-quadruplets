@@ -1,0 +1,272 @@
+{
+ "species1_ERR13828567": {
+  "contigs": 12,
+  "nt": 21607,
+  "genes": [
+   "96367:cox1",
+   "96367:cox2",
+   "96367:atp6",
+   "189559:nad1",
+   "189559:nad4",
+   "189559:nad11",
+   "165441:atp9",
+   "122622:nad2",
+   "122622:rps12",
+   "122622:nad3",
+   "79700:nad7",
+   "79700:nad5",
+   "198137:nad5",
+   "66045:cob",
+   "40229:cox3",
+   "1703506:nad7",
+   "596229:nad9"
+  ],
+  "shifts": {
+   "plus1": 87,
+   "minus1": 3,
+   "near_strict": 74,
+   "elsewhere_strict": 13,
+   "near_either": 83,
+   "elsewhere_either": 4,
+   "aligned_codons": 4129,
+   "background_strict": 0.0738,
+   "p_strict": 6.472007759124417e-70
+  },
+  "quads": {
+   "as_quadruplet": 95,
+   "as_triplet": 1,
+   "types": {
+    "UCUA": 51,
+    "UCUG": 21,
+    "UCUU": 18,
+    "UCCG": 4,
+    "UCCA": 1
+   },
+   "ref_residue_at_quads": {
+    "P": 86,
+    "I": 2,
+    "E": 1,
+    "S": 1,
+    "R": 1,
+    "-": 1,
+    "N": 2,
+    "K": 1
+   },
+   "ref_residue_at_UCA_UCG": {
+    "S": 71,
+    "A": 15,
+    "V": 4,
+    "T": 10,
+    "E": 3,
+    "P": 4,
+    "C": 3,
+    "D": 2,
+    "R": 2,
+    "K": 2,
+    "Y": 2,
+    "I": 5,
+    "N": 3,
+    "F": 1,
+    "G": 3,
+    "M": 1,
+    "L": 1
+   },
+   "ref_residue_at_CUN": {
+    "L": 18,
+    "F": 3,
+    "I": 5,
+    "S": 1,
+    "Y": 2,
+    "V": 1
+   },
+   "CCN_triplets": 20,
+   "quad_share_of_prolines": 0.826
+  },
+  "conserved": {
+   "UCU/UCC 4-base": {
+    "sites": 79,
+    "P": 79
+   },
+   "UCU/UCC triplet": {
+    "sites": 0,
+    "P": 0
+   },
+   "UCA/UCG": {
+    "sites": 57,
+    "P": 2
+   },
+   "CUN": {
+    "sites": 7,
+    "P": 0
+   },
+   "CCN": {
+    "sites": 14,
+    "P": 14
+   }
+  },
+  "leave_one_out": {
+   "premature_stop": 87,
+   "no_premature_stop": 9
+  },
+  "orfs": {
+   "loci": 17,
+   "triplet_open": 0,
+   "quad_open": 16
+  },
+  "open_nt_ge450": {
+   "top5": [
+    [
+     12216,
+     "TCT/C"
+    ],
+    [
+     3805,
+     "GGA/G"
+    ],
+    [
+     3485,
+     "ACT/C"
+    ],
+    [
+     3175,
+     "ATT/C"
+    ],
+    [
+     2811,
+     "CCT/C"
+    ]
+   ],
+   "triplet": 2783
+  },
+  "distinct_site_contexts": 95,
+  "site_contexts": 95,
+  "independent_project": {
+   "gap lengths 4": 89,
+   "exact flanks not found": 6
+  }
+ },
+ "species2_extra": {
+  "contigs": 5,
+  "nt": 12655,
+  "genes": [
+   "190618:cox1",
+   "190618:cox2",
+   "190618:atp6",
+   "228912:nad7",
+   "42553:nad5",
+   "634007:cox3"
+  ],
+  "shifts": {
+   "plus1": 51,
+   "minus1": 1,
+   "near_strict": 40,
+   "elsewhere_strict": 11,
+   "near_either": 48,
+   "elsewhere_either": 3,
+   "aligned_codons": 2121,
+   "background_strict": 0.0764,
+   "p_strict": 4.206562514304563e-35
+  },
+  "quads": {
+   "as_quadruplet": 54,
+   "as_triplet": 1,
+   "types": {
+    "UCUA": 30,
+    "UCUG": 11,
+    "UCUU": 7,
+    "UCCG": 5,
+    "UCCA": 1
+   },
+   "ref_residue_at_quads": {
+    "P": 49,
+    "I": 1,
+    "E": 1,
+    "S": 1,
+    "R": 1,
+    "N": 1
+   },
+   "ref_residue_at_UCA_UCG": {
+    "S": 41,
+    "A": 7,
+    "V": 4,
+    "T": 6,
+    "E": 1,
+    "P": 2,
+    "C": 1,
+    "Y": 2,
+    "G": 2,
+    "R": 1,
+    "I": 1,
+    "N": 1,
+    "K": 1
+   },
+   "ref_residue_at_CUN": {
+    "L": 7,
+    "F": 4,
+    "I": 4,
+    "A": 1
+   },
+   "CCN_triplets": 9,
+   "quad_share_of_prolines": 0.857
+  },
+  "conserved": {
+   "UCU/UCC 4-base": {
+    "sites": 46,
+    "P": 46
+   },
+   "UCU/UCC triplet": {
+    "sites": 0,
+    "P": 0
+   },
+   "UCA/UCG": {
+    "sites": 34,
+    "P": 1
+   },
+   "CUN": {
+    "sites": 6,
+    "P": 0
+   },
+   "CCN": {
+    "sites": 6,
+    "P": 6
+   }
+  },
+  "leave_one_out": {
+   "premature_stop": 50,
+   "no_premature_stop": 5
+  },
+  "orfs": {
+   "loci": 6,
+   "triplet_open": 0,
+   "quad_open": 6
+  },
+  "open_nt_ge450": {
+   "top5": [
+    [
+     7405,
+     "TCT/C"
+    ],
+    [
+     2260,
+     "CCT/C"
+    ],
+    [
+     1999,
+     "GTT/C"
+    ],
+    [
+     1696,
+     "GCT/C"
+    ],
+    [
+     1681,
+     "CTA/G"
+    ]
+   ],
+   "triplet": 1625
+  },
+  "distinct_site_contexts": 54,
+  "site_contexts": 54
+ },
+ "fisher_strict_vs_page_sp1": 0.6724639683789719
+}

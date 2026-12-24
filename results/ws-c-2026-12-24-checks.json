@@ -1,0 +1,266 @@
+{
+ "named_ids": {
+  "ERR13828567_8203": {
+   "length": 161,
+   "gc": 37.9,
+   "best_protein_E": "none <= 1",
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  },
+  "ERR13828567_10028": {
+   "length": 151,
+   "gc": 70.2,
+   "best_protein_E": "none <= 1",
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  },
+  "ERR13828567_10197": {
+   "length": 40300,
+   "gc": 35.8,
+   "best_protein_E": 0.003892,
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  },
+  "ERR13828567_12891": {
+   "length": 187,
+   "gc": 36.9,
+   "best_protein_E": "none <= 1",
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  },
+  "SRR35862876_2222": {
+   "length": 323,
+   "gc": 24.8,
+   "best_protein_E": "none <= 1",
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  },
+  "SRR35862876_5163": {
+   "length": 1084,
+   "gc": 31.1,
+   "best_protein_E": "none <= 1",
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  },
+  "SRR35862950_1237": {
+   "length": 399,
+   "gc": 19.5,
+   "best_protein_E": "none <= 1",
+   "nucl_hit_to_sp2_or_core": false,
+   "in_final_set": false
+  }
+ },
+ "identity_histogram_vs_core": {
+  "ERR13828567": {
+   "<80": 33,
+   "80-85": 0,
+   "85-90": 0,
+   "90-97": 0,
+   ">=97": 12
+  },
+  "ERR13828555": {
+   "<80": 26,
+   "80-85": 0,
+   "85-90": 0,
+   "90-97": 0,
+   ">=97": 52
+  },
+  "SRR35862876": {
+   "<80": 32,
+   "80-85": 0,
+   "85-90": 4,
+   "90-97": 17,
+   ">=97": 48
+  },
+  "SRR35862950": {
+   "<80": 49,
+   "80-85": 3,
+   "85-90": 2,
+   "90-97": 13,
+   ">=97": 47
+  },
+  "SRR35862961": {
+   "<80": 43,
+   "80-85": 0,
+   "85-90": 4,
+   "90-97": 11,
+   ">=97": 43
+  },
+  "SRR22455143": {
+   "<80": 59,
+   "80-85": 0,
+   "85-90": 0,
+   "90-97": 1,
+   ">=97": 20
+  }
+ },
+ "unconditioned_cross_project": {
+  "PRJEB81273|PRJNA1348496": {
+   "contigs": 27,
+   "aligned_nt": 9098,
+   "identity": 99.81,
+   "min_identity": 98.9
+  },
+  "PRJEB81273|PRJNA904067": {
+   "contigs": 6,
+   "aligned_nt": 995,
+   "identity": 97.53,
+   "min_identity": 96.6
+  },
+  "PRJNA1348496|PRJEB81273": {
+   "contigs": 85,
+   "aligned_nt": 23796,
+   "identity": 98.56,
+   "min_identity": 80.9
+  },
+  "PRJNA1348496|PRJNA904067": {
+   "contigs": 22,
+   "aligned_nt": 3194,
+   "identity": 96.89,
+   "min_identity": 81.1
+  },
+  "PRJNA904067|PRJEB81273": {
+   "contigs": 6,
+   "aligned_nt": 1015,
+   "identity": 97.98,
+   "min_identity": 97.2
+  },
+  "PRJNA904067|PRJNA1348496": {
+   "contigs": 6,
+   "aligned_nt": 1015,
+   "identity": 98.09,
+   "min_identity": 97.3
+  }
+ },
+ "same_contigs_vs_species2": {
+  "contigs": 124,
+  "identity": 89.65,
+  "max_identity": 95.5
+ },
+ "fingerprint_specificity": {
+  "ERR13828567": {
+   "other": 7806,
+   "other_ge1": 8,
+   "other_ge3": 0,
+   "final": 11,
+   "final_ge1": 8,
+   "final_ge3": 5
+  },
+  "ERR13828555": {
+   "other": 4606,
+   "other_ge1": 2,
+   "other_ge3": 0,
+   "final": 25,
+   "final_ge1": 8,
+   "final_ge3": 3
+  },
+  "SRR35862876": {
+   "other": 5193,
+   "other_ge1": 5,
+   "other_ge3": 0,
+   "final": 29,
+   "final_ge1": 13,
+   "final_ge3": 7
+  },
+  "SRR35862950": {
+   "other": 5493,
+   "other_ge1": 3,
+   "other_ge3": 0,
+   "final": 27,
+   "final_ge1": 10,
+   "final_ge3": 4
+  },
+  "SRR35862961": {
+   "other": 4616,
+   "other_ge1": 5,
+   "other_ge3": 0,
+   "final": 19,
+   "final_ge1": 15,
+   "final_ge3": 6
+  },
+  "SRR22455143": {
+   "other": 14402,
+   "other_ge1": 3,
+   "other_ge3": 0,
+   "final": 16,
+   "final_ge1": 8,
+   "final_ge3": 1
+  },
+  "all": {
+   "other": 42116,
+   "other_ge1": 26,
+   "other_ge3": 0,
+   "final": 127,
+   "final_ge1": 62,
+   "final_ge3": 26
+  }
+ },
+ "graph_distance_ERR13828567": {
+  "ERR13828567_96367": 6,
+  "ERR13828567_189559": 0,
+  "ERR13828567_165441": 8,
+  "ERR13828567_122622": 0,
+  "ERR13828567_79700": ">12 or unlinked",
+  "ERR13828567_198137": 12,
+  "ERR13828567_66045": 0,
+  "ERR13828567_40229": 2,
+  "ERR13828567_1703506": 3,
+  "ERR13828567_596229": 0,
+  "ERR13828567_1070062": ">12 or unlinked",
+  "ERR13828567_1654648": 0
+ },
+ "not_in_ERR13828567": {
+  "contigs_wholly_absent": [
+   [
+    "SRR35862950_1573910",
+    173,
+    "anchored"
+   ],
+   [
+    "SRR35862950_2222378",
+    124,
+    "anchored"
+   ],
+   [
+    "SRR35862950_2121949",
+    123,
+    "anchored"
+   ],
+   [
+    "SRR35862950_2311719",
+    115,
+    "anchored"
+   ],
+   [
+    "SRR35862950_2311720",
+    115,
+    "anchored"
+   ],
+   [
+    "SRR35862961_1571057",
+    157,
+    "anchored"
+   ],
+   [
+    "SRR35862961_2371189",
+    115,
+    "anchored"
+   ],
+   [
+    "SRR35862961_2371190",
+    115,
+    "anchored"
+   ]
+  ],
+  "largest_uncovered": {
+   "SRR35862876_836548": 286,
+   "SRR35862950_1573910": 173,
+   "SRR35862961_1571057": 157,
+   "SRR35862950_2222378": 124,
+   "SRR35862950_2121949": 123,
+   "ERR13828555_1351937": 120,
+   "SRR35862950_2311719": 115,
+   "SRR35862950_2311720": 115
+  }
+ }
+}
