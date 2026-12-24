@@ -60,9 +60,9 @@ Windows 11, i9-14900KF (24c/32t), 32 GB RAM, 1.7 TB free. **No WSL, no Docker, n
   `https://logan-pub.s3.amazonaws.com/c/{ACC}/{ACC}.contigs.fa.zst`
   FASTA headers are `>{ACC}_{index}`.
 - **Only `SRR12108688_276365` is confirmed to be a Logan contig.** The conjecture's
-  `ERR13828567_*` and `SRR35862876_*` IDs come from Anthropic's *own* assembly and do
-  **not** correspond to the same Logan contigs — verified: Logan's `ERR13828567_10197`
-  is a 40 kb contig with no mito homology. Species-1 contigs must be **reassembled**
+  `ERR13828567_*` and `SRR35862876_*` IDs probably come from Anthropic's *own* assembly:
+  Logan's `ERR13828567_10197` is a 40 kb contig with no significant mito homology. This is
+  an inference; the other named IDs had not been searched when this was written. Species-1 contigs must be **reassembled**
   from reads using the page's 25-mer recruitment method.
 - RefSeq mitochondrion division: `mitochondrion.1.genomic.gbff.gz` (403 MB) — contains
   annotated tRNA features, so the position-37 survey needs **no** tRNA predictor.
@@ -73,12 +73,15 @@ Windows 11, i9-14900KF (24c/32t), 32 GB RAM, 1.7 TB free. **No WSL, no Docker, n
 `data/SRR12108688_276365.fa` (8,952 bp, GC 31.6%) is genuinely mitochondrial:
 MMseqs2 vs *Phytophthora infestans* mito proteins gives E=3.2e-59 (218 bits).
 Critically, **the same reference protein hits in multiple frames at overlapping
-coordinates** (`NP_037603.1_9` in minus-frames 0, 1 and 2 across nt 1622–1976),
-which is the expected signature of frameshifts interrupting a gene — consistent with,
-but not yet proof of, quadruplet decoding.
+coordinates** (`NP_037603.1_9`, apocytochrome b, in minus-frames 0, 1 and 2 across
+about nt 4863–5980 of the reverse complement). This is suggestive of frameshifts
+interrupting a gene, but is not proof of them or of quadruplet decoding.
 
-A naive 11-aa sliding-window frame detector was **too noisy to localise the shifts**
-and is not evidence either way. A proper frameshift-aware aligner is required.
+Correction (2026-12-24): this section first gave the span as "nt 1622–1976". Those were
+amino-acid positions in the translated frames.
+
+An early 11-aa sliding-window frame test is **invalid**: because of the coordinate error
+above it scanned nt 1600–2000, outside the cob gene. It is not evidence either way. A proper frameshift-aware aligner is required.
 
 ## Ground rules
 
