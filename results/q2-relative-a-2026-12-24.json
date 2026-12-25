@@ -1,0 +1,38 @@
+{
+ "relative A (core)": {
+  "UCY": 1,
+  "UCR": 66,
+  "AGY": 100,
+  "Yshare": 0.231,
+  "expUCY": 15.5,
+  "obs/exp": 0.064,
+  "p_low": 4.641533500248548e-07
+ },
+ "relative A + 1590": {
+  "UCY": 10,
+  "UCR": 95,
+  "AGY": 157,
+  "Yshare": 0.308,
+  "expUCY": 32.3,
+  "obs/exp": 0.309,
+  "p_low": 1.8978712943409054e-07
+ },
+ "species 1": {
+  "UCY": 1,
+  "UCR": 132,
+  "AGY": 154,
+  "Yshare": 0.454,
+  "expUCY": 60.3,
+  "obs/exp": 0.017,
+  "p_low": 1.3292499487110927e-33
+ },
+ "Labyrinthula": {
+  "UCY": 1,
+  "UCR": 130,
+  "AGY": 133,
+  "Yshare": 0.068,
+  "expUCY": 9.0,
+  "obs/exp": 0.111,
+  "p_low": 0.0009802966305648608
+ }
+}

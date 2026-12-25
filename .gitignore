@@ -7,3 +7,9 @@ data/sra/
 data/refseq/
 tmp*/
 __pycache__/
+data/q2/*.pkl
+data/q2/tmp/
+data/q2/*.tsv
+data/q2/cand.fa
+data/q2/refs.faa
+data/q2/ours.fna
