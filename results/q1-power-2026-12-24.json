@@ -1,0 +1,135 @@
+{
+ "identity": 0.9542563600782779,
+ "residues": 4088,
+ "quad_sites": {
+  "conserved": 88,
+  "dispensable": 5
+ },
+ "ccn_sites": {
+  "conserved": 14,
+  "dispensable": 6
+ },
+ "windows": {
+  "0.02": {
+   "pairs": 1806,
+   "independent_pairs": 15,
+   "names": [
+    "Phytophthora sojae v Phytophthora ilicis 0.954",
+    "Saccharina coriacea v Laminaria hyperborea 0.954",
+    "Skeletonema subsalsum v Skeletonema tropicum 0.954",
+    "Aphanomyces astaci v Aphanomyces invadans 0.955",
+    "Alaria marginata v Agarum clathratum 0.955",
+    "Sargassum hemiphyllum v Sargassum kjellmanianum 0.955",
+    "Microchloropsis gaditana v Nannochloropsis limnetica 0.948",
+    "Pseudo-nitzschia cuspidata v Pseudo-nitzschia micropora 0.961",
+    "Lessonia spicata v Lessonia nigrescens 0.948",
+    "Haslea nusantara v Haslea karadagensis 0.965",
+    "Desmarestia viridis v Desmarestia aculeata 0.943",
+    "Eisenia bicyclis v Ecklonia maxima 0.967",
+    "Nereocystis luetkeana v Macrocystis integrifolia 0.941",
+    "Petalonia fascia v Petalonia binghamiae 0.939",
+    "Vischeria stellata v Vischeria punctata 0.938"
+   ],
+   "conserved": {
+    "control_sites": 2431,
+    "loss_rate": 0.0053,
+    "rate_range": [
+     0.0,
+     0.018
+    ],
+    "n_quad": 88,
+    "expected_losses": 0.47,
+    "reject_if_losses_at_most": null,
+    "power_if_true_rate_is": {
+     "0.5x": 0,
+     "0.25x": 0,
+     "0.1x": 0,
+     "0x": 0
+    }
+   },
+   "dispensable": {
+    "control_sites": 553,
+    "loss_rate": 0.0904,
+    "rate_range": [
+     0.034,
+     0.214
+    ],
+    "n_quad": 5,
+    "expected_losses": 0.45,
+    "reject_if_losses_at_most": null,
+    "power_if_true_rate_is": {
+     "0.5x": 0,
+     "0.25x": 0,
+     "0.1x": 0,
+     "0x": 0
+    }
+   }
+  },
+  "0.04": {
+   "pairs": 2561,
+   "independent_pairs": 26,
+   "names": [
+    "Phytophthora sojae v Phytophthora ilicis 0.954",
+    "Saccharina coriacea v Laminaria hyperborea 0.954",
+    "Skeletonema subsalsum v Skeletonema tropicum 0.954",
+    "Aphanomyces astaci v Aphanomyces invadans 0.955",
+    "Alaria marginata v Agarum clathratum 0.955",
+    "Sargassum hemiphyllum v Sargassum kjellmanianum 0.955",
+    "Microchloropsis gaditana v Nannochloropsis limnetica 0.948",
+    "Pseudo-nitzschia cuspidata v Pseudo-nitzschia micropora 0.961",
+    "Lessonia spicata v Lessonia nigrescens 0.948",
+    "Haslea nusantara v Haslea karadagensis 0.965",
+    "Desmarestia viridis v Desmarestia aculeata 0.943",
+    "Eisenia bicyclis v Ecklonia maxima 0.967",
+    "Nereocystis luetkeana v Macrocystis integrifolia 0.941",
+    "Petalonia fascia v Petalonia binghamiae 0.939",
+    "Vischeria stellata v Vischeria punctata 0.938",
+    "Costaria costata v Aureophycus aleuticus 0.932",
+    "Turbinaria ornata v Myagropsis myagroides 0.930",
+    "Scytosiphon lomentaria v Hapterophycus canaliculatus 0.925",
+    "Pseudoperonospora cubensis v Pseudoperonospora humuli 0.988",
+    "Peronospora tabacina v Peronospora belbahrii 0.920",
+    "Plasmopara viticola v Plasmopara halstedii 0.919",
+    "Fistulifera solaris v Fistulifera saprophila 0.989",
+    "Fucus vesiculosus v Fucus distichus 0.990",
+    "Nitzschia alba v Nitzschia sp. (in: diatoms) 0.917",
+    "Undaria pinnatifida v Undaria peterseniana 0.992",
+    "Colpomenia peregrina v Colpomenia sinuosa 0.993"
+   ],
+   "conserved": {
+    "control_sites": 4226,
+    "loss_rate": 0.0064,
+    "rate_range": [
+     0.0,
+     0.035
+    ],
+    "n_quad": 88,
+    "expected_losses": 0.56,
+    "reject_if_losses_at_most": null,
+    "power_if_true_rate_is": {
+     "0.5x": 0,
+     "0.25x": 0,
+     "0.1x": 0,
+     "0x": 0
+    }
+   },
+   "dispensable": {
+    "control_sites": 952,
+    "loss_rate": 0.083,
+    "rate_range": [
+     0.0,
+     0.227
+    ],
+    "n_quad": 5,
+    "expected_losses": 0.41,
+    "reject_if_losses_at_most": null,
+    "power_if_true_rate_is": {
+     "0.5x": 0,
+     "0.25x": 0,
+     "0.1x": 0,
+     "0x": 0
+    }
+   }
+  }
+ }
+}
