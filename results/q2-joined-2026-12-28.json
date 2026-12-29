@@ -1,0 +1,29 @@
+{
+ "joined contig alone": {
+  "UCY": 9,
+  "UCR": 37,
+  "AGY": 64,
+  "Yshare": 0.417,
+  "expUCY": 19.2,
+  "obs/exp": 0.469,
+  "p_low": 0.001303535115676918
+ },
+ "other core contigs": {
+  "UCY": 1,
+  "UCR": 62,
+  "AGY": 98,
+  "Yshare": 0.229,
+  "expUCY": 14.4,
+  "obs/exp": 0.069,
+  "p_low": 1.4988927094185263e-06
+ },
+ "relative A, joined": {
+  "UCY": 10,
+  "UCR": 99,
+  "AGY": 162,
+  "Yshare": 0.306,
+  "expUCY": 33.3,
+  "obs/exp": 0.3,
+  "p_low": 7.874967947829748e-08
+ }
+}

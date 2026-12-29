@@ -13,3 +13,5 @@ data/q2/*.tsv
 data/q2/cand.fa
 data/q2/refs.faa
 data/q2/ours.fna
+data/bridge/
+data/tree/tools/
