@@ -118,6 +118,67 @@ Av    ERR16680716_390552    nad2   442 aa score    808 shifts [] UCY 1 UCR 19
 Av    ERR16680716_390552    nad3   114 aa score    354 shifts [] UCY 0 UCR 2
 Av    ERR16680716_272561    cob    313 aa score   1269 shifts [] UCY 0 UCR 12
 Av    ERR16680716_136983    cox1   290 aa score   1365 shifts [] UCY 0 UCR 11
+PLA   PLA_0                 cox1   181 aa score    748 shifts [] UCY 7 UCR 6
+PLA   PLA_0                 nad4   400 aa score    600 shifts ['AC'] UCY 10 UCR 17
+PLA   PLA_0                 atp6   201 aa score    444 shifts [] UCY 1 UCR 5
+PLA   PLA_1                 cob    362 aa score   1164 shifts [] UCY 8 UCR 20
+PLA   PLA_1                 cox1   288 aa score   1154 shifts [] UCY 6 UCR 14
+PLA   PLA_1                 nad5   564 aa score    849 shifts [] UCY 15 UCR 26
+PLA   PLA_1                 nad1   294 aa score    831 shifts [] UCY 10 UCR 12
+PLA   PLA_1                 cox3   271 aa score    713 shifts [] UCY 4 UCR 14
+PLA   PLA_1                 cox2   222 aa score    666 shifts [] UCY 6 UCR 6
+PLA   PLA_1                 nad2   298 aa score    310 shifts [] UCY 13 UCR 14
+PLA   PLA_1                 atp9    72 aa score    287 shifts [] UCY 1 UCR 1
+PLA   PLA_1                 nad3   101 aa score    239 shifts [] UCY 1 UCR 4
+PLA   PLA_1                 nad4L   78 aa score    183 shifts [] UCY 5 UCR 2
+ELK   ELK_0                 cob    364 aa score   1150 shifts [] UCY 7 UCR 18
+ELK   ELK_0                 nad5   580 aa score    895 shifts ['GATT'] UCY 10 UCR 23
+ELK   ELK_0                 nad1   297 aa score    822 shifts [] UCY 9 UCR 17
+ELK   ELK_0                 cox2   226 aa score    693 shifts [] UCY 3 UCR 5
+ELK   ELK_0                 nad4L   92 aa score    185 shifts [] UCY 3 UCR 4
+ELK   ELK_1                 cox1   470 aa score   1880 shifts [] UCY 16 UCR 17
+ELK   ELK_1                 nad4   398 aa score    600 shifts ['AG', 'TTGT'] UCY 3 UCR 14
+ELK   ELK_1                 atp6   226 aa score    418 shifts [] UCY 3 UCR 6
+ELK   ELK_2                 cox3   271 aa score    701 shifts [] UCY 8 UCR 8
+ELK   ELK_2                 nad2   332 aa score    355 shifts [] UCY 3 UCR 23
+ELK   ELK_2                 nad3   109 aa score    245 shifts [] UCY 6 UCR 1
+LB    LB_0                  nad5   623 aa score   1760 shifts [] UCY 0 UCR 19
+LB    LB_0                  nad7   386 aa score   1508 shifts [] UCY 0 UCR 7
+LB    LB_0                  cob    377 aa score   1325 shifts [] UCY 0 UCR 9
+LB    LB_0                  cob    377 aa score   1325 shifts [] UCY 0 UCR 9
+LB    LB_0                  nad1   302 aa score   1038 shifts [] UCY 0 UCR 15
+LB    LB_0                  nad1   302 aa score   1038 shifts [] UCY 0 UCR 15
+LB    LB_0                  nad2   317 aa score    528 shifts [] UCY 0 UCR 6
+LB    LB_0                  nad3   113 aa score    332 shifts [] UCY 0 UCR 2
+LB    LB_0                  nad3   113 aa score    332 shifts [] UCY 0 UCR 2
+LB    LB_0                  rps12  100 aa score    324 shifts [] UCY 0 UCR 2
+LB    LB_0                  rps12  100 aa score    324 shifts [] UCY 0 UCR 2
+LB    LB_0                  nad6   169 aa score    316 shifts [] UCY 0 UCR 2
+LB    LB_0                  nad6   169 aa score    316 shifts [] UCY 0 UCR 2
+LB    LB_0                  nad2   136 aa score    240 shifts [] UCY 0 UCR 4
+LB    LB_0                  nad4L   85 aa score    235 shifts [] UCY 0 UCR 1
+LB    LB_0                  nad4L   85 aa score    235 shifts [] UCY 0 UCR 1
+W     SRR35895448_330405    cox1   382 aa score   1576 shifts [] UCY 0 UCR 15
+W     SRR35895448_330405    cox2   230 aa score    786 shifts [] UCY 0 UCR 5
+W     SRR35895448_330405    atp6   183 aa score    591 shifts [] UCY 1 UCR 2
+W     SRR35895469_102312    cob    367 aa score   1284 shifts [] UCY 1 UCR 8
+W     SRR35895469_102312    nad3    71 aa score    180 shifts [] UCY 0 UCR 3
+W     SRR35895417_75194     nad4   417 aa score   1083 shifts [] UCY 1 UCR 9
+W     SRR35895417_75194     nad1   299 aa score    908 shifts [] UCY 3 UCR 17
+W     SRR35895417_75194     nad9   146 aa score    271 shifts [] UCY 1 UCR 2
+W     SRR35895417_75194     nad4L   86 aa score    232 shifts [] UCY 0 UCR 3
+W     SRR35895417_58612     nad5   630 aa score   1403 shifts [] UCY 0 UCR 17
+W     SRR35895417_58612     cox1   109 aa score    394 shifts [] UCY 0 UCR 3
+W     SRR35895435_832727    cox3   255 aa score    734 shifts [] UCY 1 UCR 7
+W     SRR35895435_832727    nad2   326 aa score    479 shifts [] UCY 1 UCR 4
+V     SRR35895427_3390      cox1   376 aa score   1745 shifts [] UCY 3 UCR 10
+V     SRR35895427_3390      cox3   261 aa score    875 shifts [] UCY 4 UCR 3
+V     SRR35895427_3390      cox2   227 aa score    867 shifts [] UCY 1 UCR 2
+V     SRR35895427_3390      atp6   247 aa score    798 shifts [] UCY 1 UCR 3
+V     SRR35895462_22319     nad4   393 aa score   1081 shifts [] UCY 2 UCR 9
+V     SRR35895462_22319     nad11  203 aa score    448 shifts [] UCY 0 UCR 4
+V     SRR35895427_45705     nad5   603 aa score   1466 shifts [] UCY 6 UCR 10
+V     SRR35895427_45705     cox1   111 aa score    420 shifts [] UCY 0 UCR 3
 H      2711 aa, 0 shifts | UCY/UCR (3, 79) | other Y/R: GUN (9, 253) CCN (4, 70) ACN (5, 105) GCN (8, 107) GGN (71, 191) CUN (0, 18) CGN (5, 16) | AGY 86
 A589   3701 aa, 0 shifts | UCY/UCR (41, 84) | other Y/R: GUN (155, 225) CCN (39, 53) ACN (46, 77) GCN (56, 75) GGN (278, 99) CUN (23, 14) CGN (44, 31) | AGY 165
 B607   4074 aa, 2 shifts | UCY/UCR (69, 78) | other Y/R: GUN (231, 313) CCN (46, 48) ACN (38, 63) GCN (67, 76) GGN (292, 193) CUN (30, 44) CGN (42, 30) | AGY 206
@@ -128,3 +189,8 @@ M2     1440 aa, 0 shifts | UCY/UCR (20, 45) | other Y/R: GUN (67, 124) CCN (12, 
 N      1410 aa, 0 shifts | UCY/UCR (8, 33) | other Y/R: GUN (56, 97) CCN (5, 25) ACN (7, 42) GCN (0, 43) GGN (58, 90) CUN (2, 11) CGN (0, 0) | AGY 48
 Q      3554 aa, 5 shifts | UCY/UCR (61, 65) | other Y/R: GUN (130, 380) CCN (36, 45) ACN (60, 66) GCN (78, 89) GGN (208, 170) CUN (51, 237) CGN (22, 17) | AGY 146
 Av     3021 aa, 0 shifts | UCY/UCR (1, 104) | other Y/R: GUN (5, 282) CCN (3, 67) ACN (1, 117) GCN (10, 118) GGN (62, 268) CUN (1, 21) CGN (8, 10) | AGY 122
+PLA    3332 aa, 1 shifts | UCY/UCR (87, 141) | other Y/R: GUN (107, 176) CCN (41, 39) ACN (48, 90) GCN (57, 74) GGN (218, 100) CUN (40, 59) CGN (0, 0) | AGY 74
+ELK    3365 aa, 3 shifts | UCY/UCR (71, 136) | other Y/R: GUN (116, 222) CCN (25, 52) ACN (27, 88) GCN (27, 92) GGN (266, 99) CUN (28, 47) CGN (23, 23) | AGY 80
+LB     3754 aa, 0 shifts | UCY/UCR (0, 98) | other Y/R: GUN (11, 371) CCN (9, 87) ACN (10, 88) GCN (8, 126) GGN (118, 378) CUN (3, 81) CGN (5, 21) | AGY 183
+W      3501 aa, 0 shifts | UCY/UCR (9, 95) | other Y/R: GUN (66, 419) CCN (9, 58) ACN (13, 96) GCN (10, 114) GGN (106, 239) CUN (1, 6) CGN (13, 3) | AGY 187
+V      2421 aa, 0 shifts | UCY/UCR (17, 44) | other Y/R: GUN (31, 224) CCN (14, 49) ACN (26, 69) GCN (38, 69) GGN (101, 175) CUN (14, 95) CGN (5, 41) | AGY 99
