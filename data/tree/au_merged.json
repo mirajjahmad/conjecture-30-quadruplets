@@ -1,0 +1,110 @@
+{
+ "mg_all": {
+  "best": {
+   "logL": -179313.4282,
+   "delta": 0.0,
+   "pAU": 0.745,
+   "pSH": 1.0
+  },
+  "sister_relA": {
+   "logL": -179318.9993,
+   "delta": 5.5711,
+   "pAU": 0.302,
+   "pSH": 0.654
+  },
+  "sister_c1548": {
+   "logL": -179314.7973,
+   "delta": 1.3691,
+   "pAU": 0.517,
+   "pSH": 0.839
+  },
+  "sister_c4646": {
+   "logL": -179316.436,
+   "delta": 3.0079,
+   "pAU": 0.373,
+   "pSH": 0.796
+  },
+  "sister_c1509": {
+   "logL": -179316.8724,
+   "delta": 3.4442,
+   "pAU": 0.32,
+   "pSH": 0.778
+  },
+  "sister_Labyrinthula": {
+   "logL": -179709.9401,
+   "delta": 396.51,
+   "pAU": 4.46e-43,
+   "pSH": 0.0
+  },
+  "sister_all_Florida": {
+   "logL": -179318.9313,
+   "delta": 5.5031,
+   "pAU": 0.0576,
+   "pSH": 0.704
+  }
+ },
+ "mgx_all": {
+  "best": {
+   "logL": -178125.1861,
+   "delta": 0.0,
+   "pAU": 0.752,
+   "pSH": 1.0
+  },
+  "sister_relA": {
+   "logL": -178130.8347,
+   "delta": 5.6485,
+   "pAU": 0.281,
+   "pSH": 0.644
+  },
+  "sister_c1548": {
+   "logL": -178126.5846,
+   "delta": 1.3985,
+   "pAU": 0.53,
+   "pSH": 0.834
+  },
+  "sister_c4646": {
+   "logL": -178128.1414,
+   "delta": 2.9552,
+   "pAU": 0.373,
+   "pSH": 0.796
+  },
+  "sister_c1509": {
+   "logL": -178128.6493,
+   "delta": 3.4631,
+   "pAU": 0.321,
+   "pSH": 0.775
+  },
+  "sister_Labyrinthula": {
+   "logL": -178457.9395,
+   "delta": 332.75,
+   "pAU": 2.72e-05,
+   "pSH": 0.0
+  },
+  "sister_all_Florida": {
+   "logL": -178130.6357,
+   "delta": 5.4496,
+   "pAU": 0.0612,
+   "pSH": 0.706
+  }
+ },
+ "mg_nosmall": {
+  "best": {
+   "logL": -176351.657,
+   "delta": 0.00050045,
+   "pAU": 0.349,
+   "pSH": 0.664
+  },
+  "sister_relA": {
+   "logL": -176351.6565,
+   "delta": 0.0,
+   "pAU": 0.651,
+   "pSH": 1.0
+  },
+  "sister_Labyrinthula": {
+   "logL": -176732.6911,
+   "delta": 381.03,
+   "pAU": 1.76e-10,
+   "pSH": 0.0
+  }
+ }
+}

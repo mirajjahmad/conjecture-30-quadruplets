@@ -36,6 +36,9 @@ Key numbers from the page, which we aim to reproduce or refute:
 2. **Did a serine tRNA stop reading UCU/UCC before they lengthened?** Test: find
    relatives that avoid UCU and UCC while keeping UCA/UCG as serine.
 
+**Status, 2026-12-28.** Q1: not enough data to answer (`results/q1-power-2026-12-24.md`). Q2: open; none of the four
+sampled triplet relatives avoids UCU/UCC (`results/q2-answer-2026-12-28.md`).
+
 The page's own stated weakness, and our main target:
 > "Ribosomal slippage onto CUN, rather than four-base decoding, remains the default
 > explanation." … "How the quadruplets are read therefore remains open."

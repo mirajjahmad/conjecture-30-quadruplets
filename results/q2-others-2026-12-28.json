@@ -1,0 +1,42 @@
+{
+ "relative A": {
+  "ucy": 10,
+  "ucr": 86,
+  "y_other": 36,
+  "n_other": 296,
+  "p": 0.39880909492651184,
+  "sites_checked": 5,
+  "serine": 4,
+  "proline": 0
+ },
+ "c1548": {
+  "ucy": 11,
+  "ucr": 21,
+  "y_other": 31,
+  "n_other": 74,
+  "p": 0.3067970701950436,
+  "sites_checked": 11,
+  "serine": 5,
+  "proline": 0
+ },
+ "c4646": {
+  "ucy": 12,
+  "ucr": 20,
+  "y_other": 30,
+  "n_other": 67,
+  "p": 0.32130826513311966,
+  "sites_checked": 8,
+  "serine": 4,
+  "proline": 0
+ },
+ "c1509": {
+  "ucy": 9,
+  "ucr": 17,
+  "y_other": 12,
+  "n_other": 60,
+  "p": 0.9551894016554924,
+  "sites_checked": 9,
+  "serine": 4,
+  "proline": 1
+ }
+}

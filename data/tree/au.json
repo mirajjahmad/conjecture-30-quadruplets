@@ -1,0 +1,166 @@
+{
+ "main_part": {
+  "unconstrained_ML": {
+   "logL": -179310.2196,
+   "delta": 0.0,
+   "pAU": 0.79,
+   "pSH": 1.0
+  },
+  "sister_relA_core": {
+   "logL": -179316.8254,
+   "delta": 6.6059,
+   "pAU": 0.187,
+   "pSH": 0.597
+  },
+  "sister_c1590": {
+   "logL": -179312.9324,
+   "delta": 2.7128,
+   "pAU": 0.521,
+   "pSH": 0.804
+  },
+  "sister_c1509": {
+   "logL": -179313.9598,
+   "delta": 3.7403,
+   "pAU": 0.31,
+   "pSH": 0.747
+  },
+  "sister_Labyrinthula": {
+   "logL": -179709.2189,
+   "delta": 399.0,
+   "pAU": 9.56e-07,
+   "pSH": 0.0
+  },
+  "sister_all_Florida": {
+   "logL": -179317.5372,
+   "delta": 7.3177,
+   "pAU": 0.118,
+   "pSH": 0.635
+  },
+  "clade_sp12_relA_c1590_any_order": {
+   "logL": -179317.4551,
+   "delta": 7.2356,
+   "pAU": 0.137,
+   "pSH": 0.58
+  }
+ },
+ "drop_small_part": {
+  "unconstrained_ML": {
+   "logL": -176339.1804,
+   "delta": 0.0,
+   "pAU": 0.578,
+   "pSH": 1.0
+  },
+  "sister_relA_core": {
+   "logL": -176339.1811,
+   "delta": 0.0006857,
+   "pAU": 0.44,
+   "pSH": 0.96
+  },
+  "sister_c1590": {
+   "logL": -176339.698,
+   "delta": 0.5176,
+   "pAU": 0.327,
+   "pSH": 0.659
+  },
+  "sister_Labyrinthula": {
+   "logL": -176719.6213,
+   "delta": 380.44,
+   "pAU": 1.51e-44,
+   "pSH": 0.0
+  },
+  "sister_all_Florida": {
+   "logL": -176339.6984,
+   "delta": 0.51794,
+   "pAU": 0.33,
+   "pSH": 0.659
+  },
+  "clade_sp12_relA_c1590_any_order": {
+   "logL": -176339.1808,
+   "delta": 0.00035437,
+   "pAU": 0.579,
+   "pSH": 0.902
+  }
+ },
+ "main_c20": {
+  "unconstrained_ML": {
+   "logL": -179177.7367,
+   "delta": 0.0,
+   "pAU": 0.661,
+   "pSH": 1.0
+  },
+  "sister_relA_core": {
+   "logL": -179180.3608,
+   "delta": 2.6241,
+   "pAU": 0.32,
+   "pSH": 0.767
+  },
+  "sister_c1590": {
+   "logL": -179178.8619,
+   "delta": 1.1252,
+   "pAU": 0.549,
+   "pSH": 0.865
+  },
+  "sister_c1509": {
+   "logL": -179179.5858,
+   "delta": 1.8491,
+   "pAU": 0.46,
+   "pSH": 0.805
+  },
+  "sister_Labyrinthula": {
+   "logL": -179503.8195,
+   "delta": 326.08,
+   "pAU": 3.73e-35,
+   "pSH": 0.0
+  },
+  "sister_all_Florida": {
+   "logL": -179182.9145,
+   "delta": 5.1778,
+   "pAU": 0.133,
+   "pSH": 0.657
+  },
+  "clade_sp12_relA_c1590_any_order": {
+   "logL": -179180.7881,
+   "delta": 3.0514,
+   "pAU": 0.232,
+   "pSH": 0.716
+  }
+ },
+ "drop_small_c20": {
+  "unconstrained_ML": {
+   "logL": -176228.0738,
+   "delta": 0.00026975,
+   "pAU": 0.489,
+   "pSH": 0.843
+  },
+  "sister_relA_core": {
+   "logL": -176228.0735,
+   "delta": 0.0,
+   "pAU": 0.629,
+   "pSH": 1.0
+  },
+  "sister_c1590": {
+   "logL": -176228.409,
+   "delta": 0.33552,
+   "pAU": 0.331,
+   "pSH": 0.679
+  },
+  "sister_Labyrinthula": {
+   "logL": -176538.7487,
+   "delta": 310.68,
+   "pAU": 0.000107,
+   "pSH": 0.0
+  },
+  "sister_all_Florida": {
+   "logL": -176228.409,
+   "delta": 0.33545,
+   "pAU": 0.33,
+   "pSH": 0.679
+  },
+  "clade_sp12_relA_c1590_any_order": {
+   "logL": -176228.0737,
+   "delta": 0.00020849,
+   "pAU": 0.666,
+   "pSH": 0.892
+  }
+ }
+}

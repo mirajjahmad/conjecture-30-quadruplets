@@ -1,0 +1,65 @@
+[-]
+|-- [100/74]
+|   |-- [96.9/73]
+|   |   |-- Spongospora
+|   |   `-- Paracercomonas
+|   `-- [64.1/75]
+|       |-- Reclinomonas
+|       `-- [98.8/98]
+|           |-- Rhodomonas
+|           `-- Emiliania
+`-- [100/74]
+    |-- [32.6/54]
+    |   |-- [100/100]
+    |   |   |-- Cafeteria
+    |   |   `-- Cafileria
+    |   `-- [100/100]
+    |       |-- [100/100]
+    |       |   |-- Thraustochytrium
+    |       |   `-- [100/100]
+    |       |       |-- Aurantiochytrium
+    |       |       `-- Schizochytrium
+    |       `-- [100/100]
+    |           |-- Labyrinthula
+    |           `-- [99.8/100]
+    |               |-- c4646
+    |               `-- [84.8/82]
+    |                   |-- c1590
+    |                   `-- [80.2/58]
+    |                       |-- [100/100]
+    |                       |   |-- species1
+    |                       |   `-- species2
+    |                       `-- [47.2/55]
+    |                           |-- c1548
+    |                           `-- [22.7/82]
+    |                               |-- relA_core
+    |                               `-- c1509
+    `-- [91.7/90]
+        |-- [100/100]
+        |   |-- Saprolegnia
+        |   `-- [100/100]
+        |       |-- Phytophthora
+        |       `-- Pythium
+        `-- [99.9/100]
+            |-- [100/100]
+            |   |-- Ochromonas
+            |   `-- Synura
+            `-- [99.9/100]
+                |-- [87.2/86]
+                |   |-- Pelagomonas
+                |   `-- [97.8/98]
+                |       |-- Triparma
+                |       `-- [100/100]
+                |           |-- Trieres
+                |           `-- Phaeodactylum
+                `-- [84/80]
+                    |-- [100/100]
+                    |   |-- Nannochloropsis
+                    |   `-- Vischeria
+                    `-- [94/93]
+                        |-- [100/100]
+                        |   |-- Heterosigma
+                        |   `-- Chattonella
+                        `-- [100/100]
+                            |-- Ectocarpus
+                            `-- Schizocladia

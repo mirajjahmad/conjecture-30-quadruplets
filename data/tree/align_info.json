@@ -1,0 +1,1472 @@
+{
+ "conflicts": [
+  [
+   "relA_core",
+   "cox1",
+   105,
+   105
+  ],
+  [
+   "species1",
+   "nad7",
+   9,
+   9
+  ]
+ ],
+ "genes": {
+  "cox1": {
+   "aligned": 729,
+   "kept": 503,
+   "masked": 16
+  },
+  "cox2": {
+   "aligned": 1413,
+   "kept": 257,
+   "masked": 11
+  },
+  "cox3": {
+   "aligned": 334,
+   "kept": 270,
+   "masked": 6
+  },
+  "cob": {
+   "aligned": 537,
+   "kept": 385,
+   "masked": 12
+  },
+  "atp6": {
+   "aligned": 418,
+   "kept": 251,
+   "masked": 7
+  },
+  "atp9": {
+   "aligned": 78,
+   "kept": 75,
+   "masked": 1
+  },
+  "nad1": {
+   "aligned": 381,
+   "kept": 328,
+   "masked": 8
+  },
+  "nad2": {
+   "aligned": 984,
+   "kept": 497,
+   "masked": 4
+  },
+  "nad3": {
+   "aligned": 156,
+   "kept": 122,
+   "masked": 1
+  },
+  "nad4": {
+   "aligned": 851,
+   "kept": 489,
+   "masked": 11
+  },
+  "nad4L": {
+   "aligned": 108,
+   "kept": 101,
+   "masked": 0
+  },
+  "nad5": {
+   "aligned": 930,
+   "kept": 666,
+   "masked": 9
+  },
+  "nad6": {
+   "aligned": 369,
+   "kept": 202,
+   "masked": 0
+  },
+  "nad7": {
+   "aligned": 468,
+   "kept": 398,
+   "masked": 7
+  },
+  "nad9": {
+   "aligned": 345,
+   "kept": 188,
+   "masked": 2
+  },
+  "nad11": {
+   "aligned": 1035,
+   "kept": 651,
+   "masked": 4
+  },
+  "rps12": {
+   "aligned": 169,
+   "kept": 123,
+   "masked": 2
+  }
+ },
+ "quads": {},
+ "panel": {
+  "species1|cox1|ERR13828567_96367": "phyt",
+  "species1|cox2|ERR13828567_96367": "phyt",
+  "species1|atp6|ERR13828567_96367": "wide",
+  "species1|nad1|ERR13828567_189559": "phyt",
+  "species1|nad4|ERR13828567_189559": "wide",
+  "species1|nad11|ERR13828567_189559": "wide",
+  "species1|atp9|ERR13828567_165441": "wide",
+  "species1|nad2|ERR13828567_122622": "wide",
+  "species1|rps12|ERR13828567_122622": "wide",
+  "species1|nad3|ERR13828567_122622": "phyt",
+  "species1|nad7|ERR13828567_79700": "phyt",
+  "species1|nad5|ERR13828567_79700": "wide",
+  "species1|nad5|ERR13828567_198137": "phyt",
+  "species1|cob|ERR13828567_66045": "wide",
+  "species1|cox3|ERR13828567_40229": "wide",
+  "species1|nad7|ERR13828567_1703506": "wide",
+  "species1|nad9|ERR13828567_596229": "wide",
+  "species2|cob|SRR12108688_276365": "wide",
+  "species2|nad4|SRR12108688_276365": "wide",
+  "species2|nad1|SRR12108688_276365": "phyt",
+  "species2|nad2|SRR12108688_276365": "phyt",
+  "species2|nad11|SRR12108688_276365": "phyt",
+  "species2|rps12|SRR12108688_276365": "wide",
+  "species2|nad3|SRR12108688_276365": "wide",
+  "species2|nad9|SRR12108688_276365": "phyt",
+  "species2|nad4L|SRR12108688_276365": "wide",
+  "species2|nad6|SRR12108688_276365": "wide",
+  "species2|cox1|SRR12108688_190618": "phyt",
+  "species2|cox2|SRR12108688_190618": "phyt",
+  "species2|atp6|SRR12108688_190618": "wide",
+  "species2|nad7|SRR12108688_228912": "wide",
+  "species2|nad5|SRR12108688_42553": "phyt",
+  "species2|cox3|SRR12108688_634007": "wide",
+  "relA_core|nad5|SRR24919644_806": "wide",
+  "relA_core|cox1|SRR24919644_806": "phyt",
+  "relA_core|cox1|SRR24919643_208": "wide",
+  "relA_core|cox2|SRR24919645_16313": "wide",
+  "relA_core|cox1|SRR24919645_16313": "wide",
+  "relA_core|nad2|SRR24919644_5844": "phyt",
+  "relA_core|nad3|SRR24919644_5844": "phyt",
+  "relA_core|nad6|SRR24919644_5844": "wide",
+  "relA_core|cox3|SRR24919650_29863": "wide",
+  "relA_core|cob|SRR24919644_35477": "wide",
+  "c1590|nad1|SRR24919650_1590": "phyt",
+  "c1590|nad4|SRR24919650_1590": "phyt",
+  "c1590|nad11|SRR24919650_1590": "wide",
+  "c1590|cob|SRR24919650_1590": "wide",
+  "c1590|nad9|SRR24919650_1590": "wide",
+  "c1590|nad4L|SRR24919650_1590": "wide",
+  "c1548|cox3|SRR24919644_1548": "wide",
+  "c1548|nad1|SRR24919644_1548": "phyt",
+  "c1548|atp9|SRR24919644_1548": "wide",
+  "c4646|nad5|SRR24919644_4646": "wide",
+  "c4646|atp6|SRR24919644_4646": "wide",
+  "c4646|cob|SRR24919644_4646": "phyt",
+  "c1509|cox1|SRR24919647_1509": "wide"
+ },
+ "coverage": {
+  "Labyrinthula": {
+   "cox1": 493,
+   "cox2": 250,
+   "cox3": 262,
+   "cob": 381,
+   "atp6": 249,
+   "atp9": 75,
+   "nad1": 322,
+   "nad2": 484,
+   "nad3": 120,
+   "nad4": 487,
+   "nad4L": 101,
+   "nad5": 629,
+   "nad6": 190,
+   "nad7": 397,
+   "nad9": 180,
+   "nad11": 217,
+   "rps12": 100
+  },
+  "Aurantiochytrium": {
+   "cox1": 497,
+   "cox2": 250,
+   "cox3": 262,
+   "cob": 382,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 322,
+   "nad2": 492,
+   "nad3": 120,
+   "nad4": 487,
+   "nad4L": 101,
+   "nad5": 655,
+   "nad6": 194,
+   "nad7": 397,
+   "nad9": 184,
+   "nad11": 210,
+   "rps12": 121
+  },
+  "Schizochytrium": {
+   "cox1": 497,
+   "cox2": 250,
+   "cox3": 262,
+   "cob": 382,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 322,
+   "nad2": 492,
+   "nad3": 120,
+   "nad4": 486,
+   "nad4L": 101,
+   "nad5": 655,
+   "nad6": 194,
+   "nad7": 397,
+   "nad9": 184,
+   "nad11": 208,
+   "rps12": 120
+  },
+  "Thraustochytrium": {
+   "cox1": 496,
+   "cox2": 250,
+   "cox3": 262,
+   "cob": 380,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 321,
+   "nad2": 492,
+   "nad3": 120,
+   "nad4": 485,
+   "nad4L": 101,
+   "nad5": 656,
+   "nad6": 200,
+   "nad7": 397,
+   "nad9": 184,
+   "nad11": 211,
+   "rps12": 120
+  },
+  "Cafeteria": {
+   "cox1": 501,
+   "cox2": 249,
+   "cox3": 268,
+   "cob": 376,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 323,
+   "nad2": 469,
+   "nad3": 121,
+   "nad4": 445,
+   "nad4L": 96,
+   "nad5": 666,
+   "nad6": 199,
+   "nad7": 398,
+   "nad9": 188,
+   "nad11": 202,
+   "rps12": 123
+  },
+  "Cafileria": {
+   "cox1": 490,
+   "cox2": 246,
+   "cox3": 265,
+   "cob": 369,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 319,
+   "nad2": 484,
+   "nad3": 122,
+   "nad4": 488,
+   "nad4L": 93,
+   "nad5": 666,
+   "nad6": 196,
+   "nad7": 398,
+   "nad9": 182,
+   "nad11": 315,
+   "rps12": 123
+  },
+  "Phaeodactylum": {
+   "cox1": 0,
+   "cox2": 257,
+   "cox3": 270,
+   "cob": 384,
+   "atp6": 248,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 492,
+   "nad3": 122,
+   "nad4": 489,
+   "nad4L": 101,
+   "nad5": 666,
+   "nad6": 196,
+   "nad7": 398,
+   "nad9": 184,
+   "nad11": 451,
+   "rps12": 123
+  },
+  "Trieres": {
+   "cox1": 497,
+   "cox2": 247,
+   "cox3": 270,
+   "cob": 385,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 494,
+   "nad3": 122,
+   "nad4": 489,
+   "nad4L": 101,
+   "nad5": 666,
+   "nad6": 200,
+   "nad7": 398,
+   "nad9": 188,
+   "nad11": 651,
+   "rps12": 122
+  },
+  "Triparma": {
+   "cox1": 500,
+   "cox2": 256,
+   "cox3": 265,
+   "cob": 385,
+   "atp6": 251,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 491,
+   "nad3": 122,
+   "nad4": 489,
+   "nad4L": 101,
+   "nad5": 666,
+   "nad6": 200,
+   "nad7": 398,
+   "nad9": 187,
+   "nad11": 649,
+   "rps12": 122
+  },
+  "Pelagomonas": {
+   "cox1": 501,
+   "cox2": 257,
+   "cox3": 269,
+   "cob": 384,
+   "atp6": 251,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 493,
+   "nad3": 122,
+   "nad4": 484,
+   "nad4L": 101,
+   "nad5": 666,
+   "nad6": 199,
+   "nad7": 398,
+   "nad9": 188,
+   "nad11": 644,
+   "rps12": 123
+  },
+  "Ochromonas": {
+   "cox1": 492,
+   "cox2": 257,
+   "cox3": 267,
+   "cob": 385,
+   "atp6": 251,
+   "atp9": 74,
+   "nad1": 325,
+   "nad2": 484,
+   "nad3": 122,
+   "nad4": 482,
+   "nad4L": 99,
+   "nad5": 664,
+   "nad6": 199,
+   "nad7": 398,
+   "nad9": 180,
+   "nad11": 633,
+   "rps12": 123
+  },
+  "Synura": {
+   "cox1": 496,
+   "cox2": 257,
+   "cox3": 267,
+   "cob": 384,
+   "atp6": 251,
+   "atp9": 75,
+   "nad1": 326,
+   "nad2": 482,
+   "nad3": 121,
+   "nad4": 481,
+   "nad4L": 99,
+   "nad5": 657,
+   "nad6": 184,
+   "nad7": 398,
+   "nad9": 177,
+   "nad11": 637,
+   "rps12": 123
+  },
+  "Heterosigma": {
+   "cox1": 499,
+   "cox2": 257,
+   "cox3": 269,
+   "cob": 382,
+   "atp6": 251,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 483,
+   "nad3": 122,
+   "nad4": 488,
+   "nad4L": 100,
+   "nad5": 665,
+   "nad6": 202,
+   "nad7": 397,
+   "nad9": 187,
+   "nad11": 644,
+   "rps12": 122
+  },
+  "Chattonella": {
+   "cox1": 499,
+   "cox2": 257,
+   "cox3": 269,
+   "cob": 382,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 482,
+   "nad3": 122,
+   "nad4": 489,
+   "nad4L": 100,
+   "nad5": 666,
+   "nad6": 200,
+   "nad7": 397,
+   "nad9": 185,
+   "nad11": 641,
+   "rps12": 122
+  },
+  "Nannochloropsis": {
+   "cox1": 502,
+   "cox2": 257,
+   "cox3": 270,
+   "cob": 385,
+   "atp6": 251,
+   "atp9": 75,
+   "nad1": 326,
+   "nad2": 493,
+   "nad3": 122,
+   "nad4": 489,
+   "nad4L": 98,
+   "nad5": 666,
+   "nad6": 195,
+   "nad7": 398,
+   "nad9": 185,
+   "nad11": 458,
+   "rps12": 123
+  },
+  "Vischeria": {
+   "cox1": 497,
+   "cox2": 257,
+   "cox3": 270,
+   "cob": 385,
+   "atp6": 250,
+   "atp9": 75,
+   "nad1": 326,
+   "nad2": 489,
+   "nad3": 122,
+   "nad4": 485,
+   "nad4L": 98,
+   "nad5": 666,
+   "nad6": 197,
+   "nad7": 398,
+   "nad9": 187,
+   "nad11": 455,
+   "rps12": 123
+  },
+  "Ectocarpus": {
+   "cox1": 500,
+   "cox2": 256,
+   "cox3": 269,
+   "cob": 382,
+   "atp6": 249,
+   "atp9": 75,
+   "nad1": 325,
+   "nad2": 493,
+   "nad3": 120,
+   "nad4": 481,
+   "nad4L": 100,
+   "nad5": 658,
+   "nad6": 199,
+   "nad7": 398,
+   "nad9": 188,
+   "nad11": 206,
+   "rps12": 123
+  },
+  "Schizocladia": {
+   "cox1": 501,
+   "cox2": 257,
+   "cox3": 268,
+   "cob": 384,
+   "atp6": 245,
+   "atp9": 75,
+   "nad1": 323,
+   "nad2": 492,
+   "nad3": 122,
+   "nad4": 480,
+   "nad4L": 100,
+   "nad5": 659,
+   "nad6": 189,
+   "nad7": 398,
+   "nad9": 186,
+   "nad11": 204,
+   "rps12": 121
+  },
+  "Saprolegnia": {
+   "cox1": 498,
+   "cox2": 252,
+   "cox3": 270,
+   "cob": 381,
+   "atp6": 238,
+   "atp9": 75,
+   "nad1": 321,
+   "nad2": 495,
+   "nad3": 118,
+   "nad4": 485,
+   "nad4L": 100,
+   "nad5": 662,
+   "nad6": 201,
+   "nad7": 392,
+   "nad9": 187,
+   "nad11": 648,
+   "rps12": 123
+  },
+  "Phytophthora": {
+   "cox1": 492,
+   "cox2": 255,
+   "cox3": 270,
+   "cob": 383,
+   "atp6": 239,
+   "atp9": 75,
+   "nad1": 324,
+   "nad2": 496,
+   "nad3": 117,
+   "nad4": 487,
+   "nad4L": 100,
+   "nad5": 663,
+   "nad6": 202,
+   "nad7": 392,
+   "nad9": 187,
+   "nad11": 645,
+   "rps12": 123
+  },
+  "Pythium": {
+   "cox1": 494,
+   "cox2": 253,
+   "cox3": 270,
+   "cob": 383,
+   "atp6": 241,
+   "atp9": 75,
+   "nad1": 323,
+   "nad2": 496,
+   "nad3": 118,
+   "nad4": 487,
+   "nad4L": 100,
+   "nad5": 664,
+   "nad6": 200,
+   "nad7": 392,
+   "nad9": 187,
+   "nad11": 648,
+   "rps12": 123
+  },
+  "Paracercomonas": {
+   "cox1": 0,
+   "cox2": 0,
+   "cox3": 270,
+   "cob": 361,
+   "atp6": 226,
+   "atp9": 74,
+   "nad1": 322,
+   "nad2": 467,
+   "nad3": 120,
+   "nad4": 488,
+   "nad4L": 95,
+   "nad5": 636,
+   "nad6": 168,
+   "nad7": 390,
+   "nad9": 188,
+   "nad11": 0,
+   "rps12": 123
+  },
+  "Spongospora": {
+   "cox1": 493,
+   "cox2": 215,
+   "cox3": 244,
+   "cob": 378,
+   "atp6": 249,
+   "atp9": 75,
+   "nad1": 323,
+   "nad2": 488,
+   "nad3": 106,
+   "nad4": 480,
+   "nad4L": 101,
+   "nad5": 660,
+   "nad6": 181,
+   "nad7": 395,
+   "nad9": 180,
+   "nad11": 0,
+   "rps12": 0
+  },
+  "Rhodomonas": {
+   "cox1": 492,
+   "cox2": 257,
+   "cox3": 268,
+   "cob": 384,
+   "atp6": 247,
+   "atp9": 74,
+   "nad1": 325,
+   "nad2": 495,
+   "nad3": 121,
+   "nad4": 483,
+   "nad4L": 101,
+   "nad5": 665,
+   "nad6": 201,
+   "nad7": 398,
+   "nad9": 185,
+   "nad11": 637,
+   "rps12": 123
+  },
+  "Emiliania": {
+   "cox1": 496,
+   "cox2": 242,
+   "cox3": 269,
+   "cob": 381,
+   "atp6": 248,
+   "atp9": 74,
+   "nad1": 323,
+   "nad2": 478,
+   "nad3": 119,
+   "nad4": 477,
+   "nad4L": 100,
+   "nad5": 663,
+   "nad6": 196,
+   "nad7": 0,
+   "nad9": 0,
+   "nad11": 0,
+   "rps12": 122
+  },
+  "Reclinomonas": {
+   "cox1": 494,
+   "cox2": 254,
+   "cox3": 267,
+   "cob": 383,
+   "atp6": 246,
+   "atp9": 75,
+   "nad1": 328,
+   "nad2": 497,
+   "nad3": 122,
+   "nad4": 489,
+   "nad4L": 101,
+   "nad5": 666,
+   "nad6": 202,
+   "nad7": 396,
+   "nad9": 188,
+   "nad11": 636,
+   "rps12": 123
+  },
+  "species1": {
+   "cox1": 490,
+   "cox2": 229,
+   "cox3": 253,
+   "cob": 377,
+   "atp6": 243,
+   "atp9": 74,
+   "nad1": 304,
+   "nad2": 426,
+   "nad3": 115,
+   "nad4": 377,
+   "nad4L": 0,
+   "nad5": 518,
+   "nad6": 0,
+   "nad7": 385,
+   "nad9": 114,
+   "nad11": 196,
+   "rps12": 114
+  },
+  "species2": {
+   "cox1": 490,
+   "cox2": 229,
+   "cox3": 253,
+   "cob": 377,
+   "atp6": 249,
+   "atp9": 0,
+   "nad1": 304,
+   "nad2": 429,
+   "nad3": 117,
+   "nad4": 433,
+   "nad4L": 96,
+   "nad5": 623,
+   "nad6": 179,
+   "nad7": 339,
+   "nad9": 136,
+   "nad11": 197,
+   "rps12": 114
+  },
+  "relA_core": {
+   "cox1": 463,
+   "cox2": 240,
+   "cox3": 185,
+   "cob": 146,
+   "atp6": 0,
+   "atp9": 0,
+   "nad1": 0,
+   "nad2": 426,
+   "nad3": 112,
+   "nad4": 0,
+   "nad4L": 0,
+   "nad5": 627,
+   "nad6": 118,
+   "nad7": 0,
+   "nad9": 0,
+   "nad11": 0,
+   "rps12": 0
+  },
+  "c1590": {
+   "cox1": 0,
+   "cox2": 0,
+   "cox3": 0,
+   "cob": 118,
+   "atp6": 0,
+   "atp9": 0,
+   "nad1": 315,
+   "nad2": 0,
+   "nad3": 0,
+   "nad4": 274,
+   "nad4L": 95,
+   "nad5": 0,
+   "nad6": 0,
+   "nad7": 0,
+   "nad9": 140,
+   "nad11": 202,
+   "rps12": 0
+  },
+  "c1548": {
+   "cox1": 0,
+   "cox2": 0,
+   "cox3": 251,
+   "cob": 0,
+   "atp6": 0,
+   "atp9": 74,
+   "nad1": 295,
+   "nad2": 0,
+   "nad3": 0,
+   "nad4": 0,
+   "nad4L": 0,
+   "nad5": 0,
+   "nad6": 0,
+   "nad7": 0,
+   "nad9": 0,
+   "nad11": 0,
+   "rps12": 0
+  },
+  "c4646": {
+   "cox1": 0,
+   "cox2": 0,
+   "cox3": 0,
+   "cob": 109,
+   "atp6": 221,
+   "atp9": 0,
+   "nad1": 0,
+   "nad2": 0,
+   "nad3": 0,
+   "nad4": 0,
+   "nad4L": 0,
+   "nad5": 556,
+   "nad6": 0,
+   "nad7": 0,
+   "nad9": 0,
+   "nad11": 0,
+   "rps12": 0
+  },
+  "c1509": {
+   "cox1": 365,
+   "cox2": 0,
+   "cox3": 0,
+   "cob": 0,
+   "atp6": 0,
+   "atp9": 0,
+   "nad1": 0,
+   "nad2": 0,
+   "nad3": 0,
+   "nad4": 0,
+   "nad4L": 0,
+   "nad5": 0,
+   "nad6": 0,
+   "nad7": 0,
+   "nad9": 0,
+   "nad11": 0,
+   "rps12": 0
+  },
+  "Proteromonas": {
+   "cox1": 0,
+   "cox2": 0,
+   "cox3": 0,
+   "cob": 0,
+   "atp6": 0,
+   "atp9": 0,
+   "nad1": 318,
+   "nad2": 492,
+   "nad3": 121,
+   "nad4": 489,
+   "nad4L": 99,
+   "nad5": 660,
+   "nad6": 193,
+   "nad7": 392,
+   "nad9": 187,
+   "nad11": 635,
+   "rps12": 123
+  },
+  "Blastocystis": {
+   "cox1": 0,
+   "cox2": 0,
+   "cox3": 0,
+   "cob": 0,
+   "atp6": 0,
+   "atp9": 0,
+   "nad1": 325,
+   "nad2": 487,
+   "nad3": 119,
+   "nad4": 487,
+   "nad4L": 100,
+   "nad5": 660,
+   "nad6": 197,
+   "nad7": 393,
+   "nad9": 186,
+   "nad11": 644,
+   "rps12": 123
+  },
+  "Tetrahymena": {
+   "cox1": 502,
+   "cox2": 251,
+   "cox3": 0,
+   "cob": 378,
+   "atp6": 0,
+   "atp9": 74,
+   "nad1": 270,
+   "nad2": 168,
+   "nad3": 118,
+   "nad4": 467,
+   "nad4L": 0,
+   "nad5": 573,
+   "nad6": 0,
+   "nad7": 398,
+   "nad9": 170,
+   "nad11": 0,
+   "rps12": 120
+  }
+ },
+ "shared": {
+  "species1": {
+   "species2": {
+    "cox1": 490,
+    "cox2": 227,
+    "cox3": 253,
+    "cob": 377,
+    "atp6": 243,
+    "nad1": 304,
+    "nad2": 425,
+    "nad3": 115,
+    "nad4": 375,
+    "nad5": 518,
+    "nad7": 337,
+    "nad9": 105,
+    "nad11": 195,
+    "rps12": 109
+   },
+   "relA_core": {
+    "cox1": 458,
+    "cox2": 225,
+    "cox3": 179,
+    "cob": 146,
+    "nad2": 408,
+    "nad3": 112,
+    "nad5": 510
+   },
+   "c1590": {
+    "cob": 115,
+    "nad1": 304,
+    "nad4": 274,
+    "nad9": 102,
+    "nad11": 196
+   },
+   "c1548": {
+    "cox3": 245,
+    "atp9": 74,
+    "nad1": 291
+   },
+   "c4646": {
+    "cob": 108,
+    "atp6": 214,
+    "nad5": 460
+   },
+   "c1509": {
+    "cox1": 365
+   },
+   "Labyrinthula": {
+    "cox1": 490,
+    "cox2": 229,
+    "cox3": 253,
+    "cob": 377,
+    "atp6": 243,
+    "atp9": 74,
+    "nad1": 302,
+    "nad2": 425,
+    "nad3": 115,
+    "nad4": 377,
+    "nad5": 517,
+    "nad7": 385,
+    "nad9": 114,
+    "nad11": 196,
+    "rps12": 94
+   }
+  },
+  "species2": {
+   "species1": {
+    "cox1": 490,
+    "cox2": 227,
+    "cox3": 253,
+    "cob": 377,
+    "atp6": 243,
+    "nad1": 304,
+    "nad2": 425,
+    "nad3": 115,
+    "nad4": 375,
+    "nad5": 518,
+    "nad7": 337,
+    "nad9": 105,
+    "nad11": 195,
+    "rps12": 109
+   },
+   "relA_core": {
+    "cox1": 458,
+    "cox2": 227,
+    "cox3": 179,
+    "cob": 146,
+    "nad2": 408,
+    "nad3": 112,
+    "nad5": 615,
+    "nad6": 112
+   },
+   "c1590": {
+    "cob": 115,
+    "nad1": 304,
+    "nad4": 274,
+    "nad4L": 95,
+    "nad9": 130,
+    "nad11": 196
+   },
+   "c1548": {
+    "cox3": 245,
+    "nad1": 291
+   },
+   "c4646": {
+    "cob": 108,
+    "atp6": 220,
+    "nad5": 552
+   },
+   "c1509": {
+    "cox1": 365
+   },
+   "Labyrinthula": {
+    "cox1": 490,
+    "cox2": 229,
+    "cox3": 253,
+    "cob": 377,
+    "atp6": 249,
+    "nad1": 302,
+    "nad2": 428,
+    "nad3": 117,
+    "nad4": 431,
+    "nad4L": 96,
+    "nad5": 622,
+    "nad6": 168,
+    "nad7": 339,
+    "nad9": 136,
+    "nad11": 196,
+    "rps12": 98
+   }
+  },
+  "relA_core": {
+   "species1": {
+    "cox1": 458,
+    "cox2": 225,
+    "cox3": 179,
+    "cob": 146,
+    "nad2": 408,
+    "nad3": 112,
+    "nad5": 510
+   },
+   "species2": {
+    "cox1": 458,
+    "cox2": 227,
+    "cox3": 179,
+    "cob": 146,
+    "nad2": 408,
+    "nad3": 112,
+    "nad5": 615,
+    "nad6": 112
+   },
+   "c1590": {},
+   "c1548": {
+    "cox3": 182
+   },
+   "c4646": {
+    "nad5": 555
+   },
+   "c1509": {
+    "cox1": 338
+   },
+   "Labyrinthula": {
+    "cox1": 460,
+    "cox2": 240,
+    "cox3": 185,
+    "cob": 146,
+    "nad2": 425,
+    "nad3": 112,
+    "nad5": 621,
+    "nad6": 118
+   }
+  },
+  "c1590": {
+   "species1": {
+    "cob": 115,
+    "nad1": 304,
+    "nad4": 274,
+    "nad9": 102,
+    "nad11": 196
+   },
+   "species2": {
+    "cob": 115,
+    "nad1": 304,
+    "nad4": 274,
+    "nad4L": 95,
+    "nad9": 130,
+    "nad11": 196
+   },
+   "relA_core": {},
+   "c1548": {
+    "nad1": 294
+   },
+   "c4646": {
+    "cob": 109
+   },
+   "c1509": {},
+   "Labyrinthula": {
+    "cob": 118,
+    "nad1": 313,
+    "nad4": 274,
+    "nad4L": 95,
+    "nad9": 140,
+    "nad11": 202
+   }
+  },
+  "c1548": {
+   "species1": {
+    "cox3": 245,
+    "atp9": 74,
+    "nad1": 291
+   },
+   "species2": {
+    "cox3": 245,
+    "nad1": 291
+   },
+   "relA_core": {
+    "cox3": 182
+   },
+   "c1590": {
+    "nad1": 294
+   },
+   "c4646": {},
+   "c1509": {},
+   "Labyrinthula": {
+    "cox3": 251,
+    "atp9": 74,
+    "nad1": 293
+   }
+  },
+  "c4646": {
+   "species1": {
+    "cob": 108,
+    "atp6": 214,
+    "nad5": 460
+   },
+   "species2": {
+    "cob": 108,
+    "atp6": 220,
+    "nad5": 552
+   },
+   "relA_core": {
+    "nad5": 555
+   },
+   "c1590": {
+    "cob": 109
+   },
+   "c1548": {},
+   "c1509": {},
+   "Labyrinthula": {
+    "cob": 109,
+    "atp6": 220,
+    "nad5": 555
+   }
+  },
+  "c1509": {
+   "species1": {
+    "cox1": 365
+   },
+   "species2": {
+    "cox1": 365
+   },
+   "relA_core": {
+    "cox1": 338
+   },
+   "c1590": {},
+   "c1548": {},
+   "c4646": {},
+   "Labyrinthula": {
+    "cox1": 365
+   }
+  }
+ },
+ "identity": {
+  "species1": {
+   "species2": [
+    3880,
+    4073
+   ],
+   "relA_core": [
+    1203,
+    2038
+   ],
+   "c1590": [
+    597,
+    991
+   ],
+   "c1548": [
+    345,
+    610
+   ],
+   "c4646": [
+    311,
+    782
+   ],
+   "c1509": [
+    279,
+    365
+   ],
+   "Labyrinthula": [
+    2293,
+    4191
+   ],
+   "Aurantiochytrium": [
+    2169,
+    4207
+   ],
+   "Schizochytrium": [
+    2170,
+    4207
+   ],
+   "Thraustochytrium": [
+    2090,
+    4210
+   ],
+   "Cafeteria": [
+    1882,
+    4204
+   ],
+   "Phytophthora": [
+    2058,
+    4203
+   ]
+  },
+  "species2": {
+   "species1": [
+    3880,
+    4073
+   ],
+   "relA_core": [
+    1279,
+    2257
+   ],
+   "c1590": [
+    652,
+    1114
+   ],
+   "c1548": [
+    290,
+    536
+   ],
+   "c4646": [
+    328,
+    880
+   ],
+   "c1509": [
+    280,
+    365
+   ],
+   "Labyrinthula": [
+    2344,
+    4531
+   ],
+   "Aurantiochytrium": [
+    2211,
+    4553
+   ],
+   "Schizochytrium": [
+    2212,
+    4553
+   ],
+   "Thraustochytrium": [
+    2155,
+    4559
+   ],
+   "Cafeteria": [
+    1920,
+    4538
+   ],
+   "Phytophthora": [
+    2128,
+    4551
+   ]
+  },
+  "relA_core": {
+   "species1": [
+    1203,
+    2038
+   ],
+   "species2": [
+    1279,
+    2257
+   ],
+   "c1590": [
+    0,
+    0
+   ],
+   "c1548": [
+    97,
+    182
+   ],
+   "c4646": [
+    210,
+    555
+   ],
+   "c1509": [
+    260,
+    338
+   ],
+   "Labyrinthula": [
+    1167,
+    2307
+   ],
+   "Aurantiochytrium": [
+    1119,
+    2308
+   ],
+   "Schizochytrium": [
+    1117,
+    2308
+   ],
+   "Thraustochytrium": [
+    1103,
+    2312
+   ],
+   "Cafeteria": [
+    1007,
+    2302
+   ],
+   "Phytophthora": [
+    1121,
+    2312
+   ]
+  },
+  "c1590": {
+   "species1": [
+    597,
+    991
+   ],
+   "species2": [
+    652,
+    1114
+   ],
+   "relA_core": [
+    0,
+    0
+   ],
+   "c1548": [
+    157,
+    294
+   ],
+   "c4646": [
+    62,
+    109
+   ],
+   "c1509": [
+    0,
+    0
+   ],
+   "Labyrinthula": [
+    639,
+    1142
+   ],
+   "Aurantiochytrium": [
+    595,
+    1142
+   ],
+   "Schizochytrium": [
+    595,
+    1142
+   ],
+   "Thraustochytrium": [
+    571,
+    1143
+   ],
+   "Cafeteria": [
+    509,
+    1139
+   ],
+   "Phytophthora": [
+    570,
+    1142
+   ]
+  },
+  "c1548": {
+   "species1": [
+    345,
+    610
+   ],
+   "species2": [
+    290,
+    536
+   ],
+   "relA_core": [
+    97,
+    182
+   ],
+   "c1590": [
+    157,
+    294
+   ],
+   "c4646": [
+    0,
+    0
+   ],
+   "c1509": [
+    0,
+    0
+   ],
+   "Labyrinthula": [
+    324,
+    618
+   ],
+   "Aurantiochytrium": [
+    308,
+    620
+   ],
+   "Schizochytrium": [
+    309,
+    620
+   ],
+   "Thraustochytrium": [
+    307,
+    620
+   ],
+   "Cafeteria": [
+    282,
+    620
+   ],
+   "Phytophthora": [
+    315,
+    620
+   ]
+  },
+  "c4646": {
+   "species1": [
+    311,
+    782
+   ],
+   "species2": [
+    328,
+    880
+   ],
+   "relA_core": [
+    210,
+    555
+   ],
+   "c1590": [
+    62,
+    109
+   ],
+   "c1548": [
+    0,
+    0
+   ],
+   "c1509": [
+    0,
+    0
+   ],
+   "Labyrinthula": [
+    327,
+    884
+   ],
+   "Aurantiochytrium": [
+    331,
+    886
+   ],
+   "Schizochytrium": [
+    332,
+    886
+   ],
+   "Thraustochytrium": [
+    339,
+    886
+   ],
+   "Cafeteria": [
+    303,
+    885
+   ],
+   "Phytophthora": [
+    344,
+    875
+   ]
+  },
+  "c1509": {
+   "species1": [
+    279,
+    365
+   ],
+   "species2": [
+    280,
+    365
+   ],
+   "relA_core": [
+    260,
+    338
+   ],
+   "c1590": [
+    0,
+    0
+   ],
+   "c1548": [
+    0,
+    0
+   ],
+   "c4646": [
+    0,
+    0
+   ],
+   "Labyrinthula": [
+    256,
+    365
+   ],
+   "Aurantiochytrium": [
+    259,
+    365
+   ],
+   "Schizochytrium": [
+    259,
+    365
+   ],
+   "Thraustochytrium": [
+    262,
+    365
+   ],
+   "Cafeteria": [
+    245,
+    365
+   ],
+   "Phytophthora": [
+    257,
+    365
+   ]
+  }
+ }
+}
