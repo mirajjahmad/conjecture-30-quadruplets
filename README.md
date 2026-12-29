@@ -15,7 +15,7 @@ produced with Claude Code. Nothing here has been peer reviewed.
 | Is proline tRNA A37 unusual? | **Held up.** 0 of 240 stramenopile records have it, but 24.9% of all records do, mostly animals | [tRNA survey](results/ws-b-2026-12-24.md) |
 | Four-base decoding, or ribosome slippage? | **Not settled.** Sequence alignment cannot tell them apart | |
 | Q1: do quadruplets preserve dispensable prolines? | **Too little data** | [power check](results/q1-power-2026-12-24.md) |
-| Q2: did UCU/UCC empty out before lengthening? | **Probably yes, not proven.** Newly found three-base relatives and *Labyrinthula* have nearly emptied UCU/UCC (0-9% of UCN codons); the ancestor is estimated at about 10-13% (range 3-39%). But the probable closest three-base relatives still use them (19-42%) | [hunt for relatives](results/q2-hunt-2026-12-29.md) |
+| Q2: did UCU/UCC empty out before lengthening? | **Probably yes, not proven.** Newly found three-base relatives and *Labyrinthula* have nearly emptied UCU/UCC (0-9% of UCN codons); the ancestor is estimated at about 8-14% (range 2-36%). But one family that may be the closest three-base relatives still uses them (20-48%) | [hunt for relatives](results/q2-hunt-2026-12-29.md) |
 | Is the four-base code older than species 1 and 2? | **Probably.** A third close organism has four bases at all 16 sites covered, from few reads | [same report](results/q2-hunt-2026-12-29.md) |
 
 **Correction (2026-12-29):** earlier versions spoke of four triplet-using relatives. Three of them (c1548, c4646, c1509) are one
