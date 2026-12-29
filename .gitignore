@@ -16,3 +16,7 @@ data/q2/ours.fna
 data/bridge/
 data/tree/tools/
 data/tree/run/
+# Copies of the source page: kept locally, not republished
+data/catalog.index.json
+data/conjecture30.page.json
+docs/conjecture30.verbatim.txt

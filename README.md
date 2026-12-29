@@ -3,9 +3,19 @@
 Independent in-silico re-test of Claude Conjecture **#30**:
 *"Mitochondria of two marine protists may encode most prolines with four-base codons."*
 
-Source: https://conjectures.claude.com/genome-gazing/30
-Machine-readable body: `data/conjecture30.page.json` (fetched from `/data/c/30/v1/page.json`)
-Verbatim text of all 15 blocks: `docs/conjecture30.verbatim.txt`
+Source: https://conjectures.claude.com/genome-gazing/30 (the page's own text and data files are not copied here).
+This is an independent check, not affiliated with or endorsed by Anthropic. Most of the code, analysis and write-ups were
+produced with Claude Code. Nothing here has been peer reviewed.
+
+## Results so far (2026-12-28)
+
+| Question | Result | Details |
+|---|---|---|
+| Do UCU/UCC take a fourth base and line up with proline? | **Held up.** Species 1, other samples: 95 of 96 UCU/UCC are quadruplets. Species 2: 44 of 44 in the main contig, 54 of 55 in five more | [aligner](results/ws-a-2026-12-24.md), [replication](results/replication-2026-12-24.md) |
+| Is proline tRNA A37 unusual? | **Held up.** 0 of 240 stramenopile records have it, but 24.9% of all records do, mostly animals | [tRNA survey](results/ws-b-2026-12-24.md) |
+| Four-base decoding, or ribosome slippage? | **Not settled.** Sequence alignment cannot tell them apart | |
+| Q1: do quadruplets preserve dispensable prolines? | **Too little data** | [power check](results/q1-power-2026-12-24.md) |
+| Q2: did UCU/UCC empty out before lengthening? | **Open.** All four sampled triplet relatives still use UCU as serine | [answer so far](results/q2-answer-2026-12-28.md), [tree](results/tree-2026-12-28.md) |
 
 ## The claim
 
@@ -35,9 +45,6 @@ Key numbers from the page, which we aim to reproduce or refute:
    substitutions into frameshifts? Test: proline loss rate vs triplet-using relatives.
 2. **Did a serine tRNA stop reading UCU/UCC before they lengthened?** Test: find
    relatives that avoid UCU and UCC while keeping UCA/UCG as serine.
-
-**Status, 2026-12-28.** Q1: not enough data to answer (`results/q1-power-2026-12-24.md`). Q2: open; none of the four
-sampled triplet relatives avoids UCU/UCC (`results/q2-answer-2026-12-28.md`).
 
 The page's own stated weakness, and our main target:
 > "Ribosomal slippage onto CUN, rather than four-base decoding, remains the default
