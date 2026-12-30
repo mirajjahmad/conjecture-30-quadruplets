@@ -1,0 +1,20 @@
+masked Fisher 0.0068729282499425505 within-gene exact lower tail 0.006916221033868094
+stop N genes with TAG 4 of 7 hits 7
+stop Q genes with TAG 10 of 12 hits 12
+stop PLA genes with TAG 0 of 12 hits 13
+stop ELK genes with TAG 0 of 11 hits 11
+mask N genes with TAG 7 of 9 hits 9
+mask Q genes with TAG 13 of 13 hits 13
+mask PLA genes with TAG 0 of 12 hits 13
+mask ELK genes with TAG 2 of 11 hits 11
+E263 overlap [[  35 2233]
+ [   0 2198]] 2197
+GC 2198 0.3525932666060055
+GC 1521 0.4569362261669954
+E263 include atp1 False Counter({'units': 1442, 'R': 20, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0})
+E263 include atp1 True Counter({'units': 1949, 'Y': 22, 'R': 22, 'shifts': 0, 'TAA': 0, 'TAG': 0})
+0.8 reads 45 fragments 31 contexts 18 all four 15 genes ['atp6', 'atp9', 'cox1', 'cox2', 'cox3', 'nad5']
+0.85 reads 41 fragments 27 contexts 16 all four 16 genes ['atp6', 'atp9', 'cox1', 'cox2', 'cox3', 'nad5']
+0.88 reads 41 fragments 27 contexts 16 all four 16 genes ['atp6', 'atp9', 'cox1', 'cox2', 'cox3', 'nad5']
+0.9 reads 37 fragments 25 contexts 15 all four 15 genes ['atp6', 'atp9', 'cox1', 'cox2', 'cox3', 'nad5']
+0.92 reads 33 fragments 23 contexts 14 all four 14 genes ['atp6', 'atp9', 'cox1', 'cox2', 'cox3', 'nad5']

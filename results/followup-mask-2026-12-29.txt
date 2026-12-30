@@ -1,0 +1,64 @@
+N SRR35862902_37169 cox1 + 2 707 825 {'units': 236, 'shifts': 0, 'TAA': 0, 'TAG': 3, 'Y': 1, 'R': 3} {'S': 1, 'G': 1, 'T': 1}
+N SRR35862902_37169 nad1 + 736 1636 692 {'units': 301, 'shifts': 0, 'TAA': 0, 'TAG': 5, 'Y': 1, 'R': 9} {'S': 2, 'A': 2, 'F': 1}
+N SRR35862902_37169 cox2 + 2362 3055 659 {'units': 232, 'shifts': 0, 'TAA': 0, 'TAG': 4, 'Y': 1, 'R': 7} {'E': 1, 'A': 1, 'S': 2}
+N SRR35862902_37169 nad4L + 1656 1920 174 {'units': 89, 'shifts': 0, 'TAA': 0, 'TAG': 3, 'Y': 0, 'R': 4} {'T': 2, 'G': 1}
+N SRR35862913_101191 nad4 + 3213 4248 678 {'units': 346, 'shifts': 0, 'TAA': 0, 'TAG': 7, 'Y': 1, 'R': 8} {'D': 1, 'G': 1, 'S': 2, 'T': 1, 'P': 1, 'L': 1}
+N SRR35862913_101191 atp9 + 2613 2826 274 {'units': 72, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 1, 'R': 2} {}
+N SRR35862913_101191 nad3 + 49 349 226 {'units': 101, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 1, 'R': 3} {}
+N SRR35862913_101191 rps12 + 4878 5193 215 {'units': 106, 'shifts': 0, 'TAA': 0, 'TAG': 1, 'Y': 2, 'R': 2} {'S': 1}
+N SRR35862913_101191 nad6 + 4393 4975 165 {'units': 195, 'shifts': 2, 'TAA': 0, 'TAG': 3, 'Y': 0, 'R': 1} {'G': 1, 'R': 1, 'E': 1}
+TOTAL N {'units': 1678, 'shifts': 2, 'TAA': 0, 'TAG': 26, 'Y': 8, 'R': 40, 'S': 8, 'G': 4, 'T': 4, 'A': 3, 'F': 1, 'E': 2, 'D': 1, 'P': 1, 'L': 1}
+Q SRR32182497_103608 nad1 - 189 1113 806 {'units': 309, 'shifts': 0, 'TAA': 0, 'TAG': 13, 'Y': 9, 'R': 10} {'G': 3, 'A': 3, 'N': 1, 'S': 5, 'T': 1}
+Q SRR32182497_103608 nad4 - 2848 4228 747 {'units': 461, 'shifts': 0, 'TAA': 0, 'TAG': 11, 'Y': 6, 'R': 9} {'L': 2, 'G': 2, 'S': 4, '-': 1, 'Q': 1, 'E': 1}
+Q SRR32182497_103608 cox2 - 2141 2861 722 {'units': 241, 'shifts': 2, 'TAA': 0, 'TAG': 2, 'Y': 7, 'R': 6} {'E': 1, 'S': 1}
+Q SRR32182497_103608 atp6 - 1453 2158 606 {'units': 236, 'shifts': 0, 'TAA': 0, 'TAG': 9, 'Y': 1, 'R': 4} {'S': 3, 'G': 1, 'A': 2, 'V': 1, 'L': 1, 'T': 1}
+Q SRR32182497_103608 rps12 - 4778 5066 226 {'units': 97, 'shifts': 0, 'TAA': 0, 'TAG': 3, 'Y': 0, 'R': 0} {'S': 1, '-': 1, 'H': 1}
+Q SRR32182497_103608 nad6 - 4257 4701 201 {'units': 149, 'shifts': 0, 'TAA': 0, 'TAG': 5, 'Y': 5, 'R': 1} {'G': 2, 'V': 2, 'L': 1}
+Q SRR32182497_103608 nad4L - 1121 1397 198 {'units': 93, 'shifts': 0, 'TAA': 0, 'TAG': 3, 'Y': 2, 'R': 3} {'W': 1, 'S': 1, 'A': 1}
+Q SRR32182497_107548 cox1 + 147 1617 1848 {'units': 491, 'shifts': 0, 'TAA': 0, 'TAG': 12, 'Y': 6, 'R': 8} {'G': 2, 'S': 3, 'T': 2, 'F': 1, 'I': 1, 'E': 1, 'A': 1, 'V': 1}
+Q SRR32182497_107548 cox3 + 1713 2475 747 {'units': 255, 'shifts': 0, 'TAA': 0, 'TAG': 10, 'Y': 4, 'R': 3} {'W': 1, 'L': 1, 'G': 2, 'M': 1, 'Q': 1, 'S': 1, 'E': 1, 'T': 2}
+Q SRR32182497_20134 nad2 + 3240 4200 361 {'units': 321, 'shifts': 2, 'TAA': 0, 'TAG': 10, 'Y': 10, 'R': 5} {'V': 3, 'A': 1, 'T': 3, 'G': 2, 'E': 1}
+Q SRR32182497_20134 nad3 + 2651 2972 251 {'units': 108, 'shifts': 0, 'TAA': 0, 'TAG': 2, 'Y': 1, 'R': 2} {'S': 2}
+Q SRR32182497_92723 nad5 - 152 1952 1086 {'units': 601, 'shifts': 0, 'TAA': 0, 'TAG': 25, 'Y': 11, 'R': 11} {'A': 2, 'M': 2, 'D': 1, 'L': 1, 'G': 4, 'S': 7, 'T': 1, 'V': 3, 'N': 1, 'Q': 1, 'E': 1, 'H': 1}
+Q SRR32182497_111809 cob - 1736 2786 1149 {'units': 351, 'shifts': 0, 'TAA': 0, 'TAG': 10, 'Y': 4, 'R': 7} {'G': 2, 'S': 6, 'T': 1, 'D': 1}
+TOTAL Q {'units': 3713, 'shifts': 4, 'TAA': 0, 'TAG': 115, 'Y': 66, 'R': 69, 'G': 20, 'A': 10, 'N': 2, 'S': 34, 'T': 11, 'L': 6, '-': 2, 'Q': 3, 'E': 6, 'V': 10, 'H': 2, 'W': 2, 'F': 1, 'I': 1, 'M': 3, 'D': 2}
+E263 SRR26321231_8767 atp1 + 2435 3953 1774 {'units': 507, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 22, 'R': 2} {}
+E263 SRR26321231_8767 nad2 + 1272 2250 519 {'units': 327, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 2} {}
+E263 SRR26321231_8767 nad3 + 626 947 228 {'units': 108, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 1} {}
+E263 SRR26321231_8767 nad6 + 79 637 184 {'units': 187, 'shifts': 0, 'TAA': 0, 'TAG': 1, 'Y': 0, 'R': 0} {'K': 1}
+E263 SRR26321231_65125 nad4 - 341 1292 715 {'units': 318, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 5} {}
+E263 SRR26321231_98873 cob + 0 444 605 {'units': 149, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 4} {}
+E263 SRR26321231_58412 cox2 + 3 429 441 {'units': 143, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 3} {}
+E263 SRR26321231_473589 cox2 - 1 151 199 {'units': 51, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 0} {}
+E263 SRR26321231_219172 nad11 - 50 299 183 {'units': 84, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 1} {}
+E263 SRR26321228_4189 nad2 + 1237 2242 542 {'units': 336, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 2} {}
+E263 SRR26321228_4189 nad3 + 591 912 228 {'units': 108, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 1} {}
+E263 SRR26321228_4189 nad6 + 44 602 184 {'units': 187, 'shifts': 0, 'TAA': 0, 'TAG': 1, 'Y': 0, 'R': 0} {'K': 1}
+E263 SRR26321228_297828 nad1 - 3 279 285 {'units': 93, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 0, 'R': 4} {}
+TOTAL E263 {'units': 2598, 'shifts': 0, 'TAA': 0, 'TAG': 2, 'Y': 22, 'R': 25, 'K': 2}
+PLA PLA_0 cox1 + 8647 9190 715 {'units': 182, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 7, 'R': 6} {}
+PLA PLA_0 nad4 + 1843 3039 600 {'units': 400, 'shifts': 1, 'TAA': 0, 'TAG': 0, 'Y': 10, 'R': 17} {}
+PLA PLA_0 atp6 + 3569 4169 444 {'units': 201, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 1, 'R': 5} {}
+PLA PLA_1 cob + 7037 8132 1163 {'units': 366, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 8, 'R': 21} {}
+PLA PLA_1 cox1 + 10 856 1083 {'units': 283, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 6, 'R': 13} {}
+PLA PLA_1 nad5 + 5086 6808 715 {'units': 575, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 17, 'R': 27} {}
+PLA PLA_1 cox3 + 14528 15338 713 {'units': 271, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 4, 'R': 14} {}
+PLA PLA_1 nad1 + 8451 9333 704 {'units': 295, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 10, 'R': 12} {}
+PLA PLA_1 cox2 + 4319 5012 655 {'units': 232, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 6, 'R': 6} {}
+PLA PLA_1 atp9 + 1858 2071 283 {'units': 72, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 1, 'R': 1} {}
+PLA PLA_1 nad2 + 15967 16850 256 {'units': 295, 'shifts': 1, 'TAA': 0, 'TAG': 0, 'Y': 14, 'R': 13} {}
+PLA PLA_1 nad3 + 15385 15679 216 {'units': 99, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 1, 'R': 4} {}
+PLA PLA_1 nad4L + 8155 8428 170 {'units': 92, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 6, 'R': 3} {}
+TOTAL PLA {'units': 3363, 'shifts': 2, 'TAA': 0, 'TAG': 0, 'Y': 91, 'R': 142}
+ELK ELK_0 cob - 3164 4271 1112 {'units': 370, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 7, 'R': 18} {}
+ELK ELK_0 nad1 - 4591 5482 732 {'units': 298, 'shifts': 0, 'TAA': 0, 'TAG': 1, 'Y': 9, 'R': 17} {'G': 1}
+ELK ELK_0 nad5 - 1264 2650 709 {'units': 463, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 12, 'R': 19} {}
+ELK ELK_0 cox2 - 515 1190 680 {'units': 226, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 3, 'R': 5} {}
+ELK ELK_0 nad4L - 4291 4564 185 {'units': 92, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 3, 'R': 4} {}
+ELK ELK_1 cox1 - 270 1692 1759 {'units': 475, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 16, 'R': 17} {}
+ELK ELK_1 nad4 - 4659 5835 599 {'units': 393, 'shifts': 0, 'TAA': 0, 'TAG': 1, 'Y': 4, 'R': 13} {'F': 1}
+ELK ELK_1 atp6 - 2246 2921 418 {'units': 226, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 3, 'R': 6} {}
+ELK ELK_2 cox3 + 2449 3259 701 {'units': 271, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 8, 'R': 8} {}
+ELK ELK_2 nad2 + 3857 4754 295 {'units': 300, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 2, 'R': 22} {}
+ELK ELK_2 nad3 + 3300 3606 213 {'units': 103, 'shifts': 0, 'TAA': 0, 'TAG': 0, 'Y': 6, 'R': 1} {}
+TOTAL ELK {'units': 3217, 'shifts': 0, 'TAA': 0, 'TAG': 2, 'Y': 73, 'R': 130, 'G': 1, 'F': 1}
