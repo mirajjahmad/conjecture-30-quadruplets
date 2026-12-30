@@ -7,6 +7,12 @@ Source: https://conjectures.claude.com/genome-gazing/30 (the page's own text and
 This is an independent check, not affiliated with or endorsed by Anthropic. Most of the code, analysis and write-ups were
 produced with Claude Code. Nothing here has been peer reviewed.
 
+## [Evidence audit](results/audit-2026-12-29.md)
+
+With both focal species removed from the protein reference panel, 133 of 154 aligned UCU/UCC units span four bases in the two protists, versus 0 of 510 in relatives. Of those 133, 127 align opposite proline. Counts depend on the reference panel. These observations support the frame pattern but leave ribosome movement unresolved.
+
+The audit revises the earlier interpretation of Q2. Low use in relatives tracks a broader codon preference, and the reconstructed node predates an unsampled branch. The order of events remains open.
+
 ## Results so far (2026-12-29)
 
 | Question | Result | Details |
@@ -15,7 +21,7 @@ produced with Claude Code. Nothing here has been peer reviewed.
 | Is proline tRNA A37 unusual? | **Held up.** 0 of 240 stramenopile records have it, but 24.9% of all records do, mostly animals | [tRNA survey](results/ws-b-2026-12-24.md) |
 | Four-base decoding, or ribosome slippage? | **Not settled.** Sequence alignment cannot tell them apart | |
 | Q1: do quadruplets preserve dispensable prolines? | **Too little data** | [power check](results/q1-power-2026-12-24.md) |
-| Q2: did UCU/UCC empty out before lengthening? | **Probably yes, not proven.** Newly found three-base relatives and *Labyrinthula* have nearly emptied UCU/UCC (0-9% of UCN codons); the ancestor is estimated at about 8-15% (range 2-33%). But that leans on four relatives (23-25% without them), and one family that may be the closest three-base relatives still uses them (20-48%). No clearly closer relative was found | [hunt for relatives](results/q2-hunt-2026-12-29.md), [curated collections](results/hunt-curated-2026-12-28.md) |
+| Q2: did UCU/UCC empty out before lengthening? | **Timing unresolved.** Newly found three-base relatives and *Labyrinthula* have nearly emptied UCU/UCC (0-9% of UCN codons); the ancestor is estimated at about 8-15% (range 2-33%). But that leans on four relatives (23-25% without them), and one family that may be the closest three-base relatives still uses them (20-48%). No clearly closer relative was found | [hunt for relatives](results/q2-hunt-2026-12-29.md), [curated collections](results/hunt-curated-2026-12-28.md) |
 | Q2, tRNA: did the serine tRNA gene change? | **No visible change.** Its anticodon loop shows no consistent difference between organisms that emptied UCU/UCC and those that use them; a chemical modification would not show. New clue: both four-base species carry an extra serine tRNA (CGA) that none of 236 published stramenopile genomes has | [serine tRNA](results/trna-ser-2026-12-29.md) |
 | Is the four-base code older than species 1 and 2? | **Probably.** A third close organism has four bases at all 16 sites covered, from few reads. The source page already reports a third four-base species; whether it is the same one was not checked | [same report](results/q2-hunt-2026-12-29.md) |
 
